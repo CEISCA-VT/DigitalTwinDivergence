@@ -315,6 +315,7 @@ def build_fold_split(
     test_sequence: str,
     validation_count: int,
     excluded_sequence: str | None = None,
+    excluded_sequences: tuple[str, ...] = (),
 ) -> tuple[
     list[str],
     list[str],
@@ -352,7 +353,12 @@ def build_fold_split(
     if excluded_sequence is not None and excluded_sequence not in SEQUENCES:
         raise ValueError(f"Unknown additional excluded sequence: {excluded_sequence}")
 
-    eligible_count = len(SEQUENCES) - 1 - int(excluded_sequence is not None)
+    excluded = set(excluded_sequences)
+    if excluded_sequence is not None:
+        excluded.add(excluded_sequence)
+    if test_sequence in excluded or not excluded.issubset(SEQUENCES):
+        raise ValueError("Additional exclusions must be known sequences other than the target")
+    eligible_count = len(SEQUENCES) - 1 - len(excluded)
 
     if validation_count >= eligible_count:
         raise ValueError(
@@ -379,7 +385,7 @@ def build_fold_split(
 
         offset += 1
 
-        if candidate == test_sequence or candidate == excluded_sequence:
+        if candidate == test_sequence or candidate in excluded:
             continue
 
         validation.append(
@@ -392,7 +398,7 @@ def build_fold_split(
         in SEQUENCES
         if (
             sequence != test_sequence
-            and sequence != excluded_sequence
+            and sequence not in excluded
             and sequence not in validation
         )
     ]
@@ -3590,6 +3596,8 @@ def parse_args() -> argparse.Namespace:
             "normalization, validation, and checkpoint selection."
         ),
     )
+    parser.add_argument("--additional-excluded-sequences", nargs="*", choices=SEQUENCES,
+                        default=[], help="Additional whole-environment exclusions for every fitting stage.")
 
     parser.add_argument(
         "--feature-derivative-mode",
@@ -4163,6 +4171,7 @@ def main() -> int:
             args.validation_count,
 
             args.additional_excluded_sequence,
+            tuple(args.additional_excluded_sequences),
         )
 
         fold_splits.append(
@@ -4175,6 +4184,8 @@ def main() -> int:
 
                 "additional_excluded_sequence":
                     args.additional_excluded_sequence,
+
+                "additional_excluded_sequences": list(args.additional_excluded_sequences),
 
                 "feature_derivative_mode":
                     args.feature_derivative_mode,

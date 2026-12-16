@@ -443,9 +443,12 @@ def causal_backward_features(
 
 
 def restricted_fold_split(
-    test_sequence: str, validation_count: int, excluded_sequence: str | None
+    test_sequence: str, validation_count: int, excluded_sequence: str | None,
+    excluded_sequences: tuple[str, ...] = (),
 ) -> tuple[list[str], list[str]]:
     """Deterministic split with an optional upstream outer-sequence exclusion."""
+    if excluded_sequences:
+        return original.build_fold_split(test_sequence, validation_count, excluded_sequence, excluded_sequences)
     if excluded_sequence is None:
         return original.build_fold_split(test_sequence, validation_count)
     if excluded_sequence == test_sequence:
@@ -1067,6 +1070,7 @@ def run_one(args: argparse.Namespace) -> Path:
 
     test_name = args.test_sequence
     excluded_name = args.additional_excluded_sequence
+    excluded_names = sorted(set(getattr(args, "additional_excluded_sequences", [])))
     base_seed = int(args.base_seed)
     replicate = SEED_TO_REPLICATE[base_seed]
     fold_index = original.SEQUENCES.index(test_name)
@@ -1097,6 +1101,7 @@ def run_one(args: argparse.Namespace) -> Path:
         "repo_dirty": dirty,
         "test_sequence": test_name,
         "additional_excluded_sequence": excluded_name,
+        "additional_excluded_sequences": excluded_names,
         "feature_derivative_mode": args.feature_derivative_mode,
         "v1_checkpoint_source": (
             str(direct_v1_checkpoint) if direct_v1_checkpoint else "frozen_v1_manifest"
@@ -1158,7 +1163,7 @@ def run_one(args: argparse.Namespace) -> Path:
     canonical, slow_features_raw, slow_bias_targets = build_all_canonical(prepared, data_root)
 
     training_names, validation_names = restricted_fold_split(
-        test_name, int(defaults.validation_count), excluded_name
+        test_name, int(defaults.validation_count), excluded_name, tuple(excluded_names)
     )
     print("Train      :", training_names)
     print("Validation :", validation_names)
@@ -1167,6 +1172,8 @@ def run_one(args: argparse.Namespace) -> Path:
     print("Derivatives:", args.feature_derivative_mode)
     if excluded_name in set(training_names + validation_names + [test_name]):
         raise RuntimeError("Additional excluded sequence leaked into a model-development split")
+    if set(excluded_names) & set(training_names + validation_names + [test_name]):
+        raise RuntimeError("An excluded environment sequence leaked into model development")
 
     manifest["split_provenance"] = {
         "training_sequences": list(training_names),
@@ -1175,6 +1182,7 @@ def run_one(args: argparse.Namespace) -> Path:
         "checkpoint_selection_sequences": list(validation_names),
         "excluded_test_sequence": test_name,
         "additional_excluded_sequence": excluded_name,
+        "additional_excluded_sequences": excluded_names,
     }
     write_json(run_dir / "run_manifest.json", manifest)
 
@@ -1483,6 +1491,8 @@ def build_parser() -> argparse.ArgumentParser:
         default="centered",
         help="Derivative convention for the six fast V2 inputs; default preserves frozen V2.",
     )
+    parser.add_argument("--additional-excluded-sequences", nargs="*", choices=original.SEQUENCES,
+                        default=[], help="Whole-environment exclusions from training, normalization and validation.")
     parser.add_argument(
         "--v1-checkpoint",
         type=Path,
