@@ -1,0 +1,39 @@
+{
+  "schema": "euroc_study_v1",
+  "name": "Causal stereo odometry with IMU fallback and learned increment correction",
+  "flights": ["V1_01_easy", "V1_02_medium", "V1_03_difficult", "V2_01_easy", "V2_02_medium", "V2_03_difficult"],
+  "seeds": [42, 1042, 2042],
+  "source_rate_hz": 10,
+  "reference": "provider_state_groundtruth_estimate0_vicon_imu_batch",
+  "initialization": "One known reference pose at first source time only; no full-trajectory alignment",
+  "capture_allowance_ms": 25,
+  "minimum_frontend_compute_ms": 100,
+  "extra_availability_ms": [0, 100],
+  "reference_shift_ms": [-10, 0, 10],
+  "training": {
+    "hidden_candidates": [32, 64], "layers": 1, "history_samples": 20,
+    "epochs": 40, "patience": 6, "batch_size": 128, "learning_rate": 0.001,
+    "weight_decay": 0.0001, "translation_correction_mps": 1.0,
+    "rotation_correction_radps": 0.5,
+    "validation_rule": "Next flight in fixed ordered list; train on other four; outer test excluded"
+  },
+  "contracts": [
+    {"name": "local_1s", "horizon_s": 1, "position_m": 0.20, "rotation_deg": 5, "max_age_s": 0.20},
+    {"name": "local_5s", "horizon_s": 5, "position_m": 0.50, "rotation_deg": 10, "max_age_s": 0.50},
+    {"name": "global_pose", "horizon_s": 0, "position_m": 0.50, "rotation_deg": 10, "max_age_s": 0.50}
+  ],
+  "joint_requirement": 0.95,
+  "observable_requirement": 0.95,
+  "maximum_failure_duration_s": 0.50,
+  "scoring_warmup_s": 3,
+  "query_rate_hz": 10,
+  "query_seed": 20261216,
+  "query_modes": ["aligned", "asynchronous"],
+  "receivers": ["hold", "constant_velocity"],
+  "delivery": [
+    {"name": "ideal", "rate_hz": 10, "delay_ms": 0},
+    {"name": "practical", "rate_hz": 5, "delay_ms": 50},
+    {"name": "degraded", "rate_hz": 2, "delay_ms": 200}
+  ],
+  "contract_rationale": "Declared MAV pose/motion-monitoring resolution: 0.2 m and 5 deg over 1 s, 0.5 m and 10 deg over 5 s or current pose; age budgets of 0.2/0.5 s constrain state currency separately. 95 percent joint pass and 0.5 s maximum failure episode assess continuity. These are predeclared study requirements, not a certified flight-control or obstacle-avoidance guarantee. Original i2Nav tolerances are not reused. Report aggregate and burst-constrained outcomes separately."
+}

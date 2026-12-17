@@ -1,0 +1,4 @@
+# Install in the existing training environment without replacing working CUDA torch.
+-r requirements.txt
+opencv-python-headless>=4.10,<4.12
+PyYAML>=6.0
