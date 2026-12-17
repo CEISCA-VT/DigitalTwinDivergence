@@ -58,8 +58,30 @@ one of 18 baseline cases meets the aggregate contract and none meets the
 contract and one meets the burst limit. These exploratory baseline counts
 must not be substituted for the locked trained-bank findings.
 
-To repeat the timing diagnostic on the **trained** source on Falcon, after
-making this script available there, run:
+The trained-source diagnostic was completed on the audited Falcon bank and
+transferred as `euroc_timing_diagnostic_review.tar.gz`. Its 486 rows cover
+six flights, three seeds, three services, three delivery conditions and three
+timing models. The CSV hash matches its manifest. Flight-level decisions below
+average the three seeds for joint satisfaction and use the worst seed for the
+0.5-s failure-episode limit, matching the locked evaluator:
+
+| Source availability | Mean joint satisfaction, ideal delivery | Ideal aggregate qualifications | Ideal qualifications with burst limit |
+| --- | ---: | ---: | ---: |
+| Locked serial 100-ms floor | 0.139 | 0/18 | 0/18 |
+| Measured serial frontend, no floor | 0.439 | 2/18 | 1/18 |
+| Immediate-source upper bound | 0.695 | 8/18 | 1/18 |
+
+With no floor, only V1_01_easy and V2_01_easy qualify for the local-5-s
+service under ideal network delivery. Only V1_01_easy also meets the burst
+limit. Neither qualifies at the practical or degraded delivery point, so
+these are two exploratory aggregate delivery-remediable comparisons and one
+burst-constrained comparison. No global-pose case qualifies in any timing
+variant. The immediate-source variant is an impossible zero-computation-delay
+upper bound. Although eight of its 18 ideal cases clear the aggregate
+requirement, seven of those still violate the 0.5-s burst limit. It cannot
+be used as a deployment result.
+
+To reproduce the trained diagnostic on Falcon, run:
 
 ```bash
 python -m scripts.diagnose_euroc_timing \
@@ -69,9 +91,8 @@ python -m scripts.diagnose_euroc_timing \
 ```
 
 The script requires the complete source bank, refuses an incomplete audit,
-and leaves the original bank and evidence unchanged. The review transfer
-archive contains only manifests and summary CSVs, so that trained-source
-diagnostic cannot be run from the transfer archive alone.
+and leaves the original bank and evidence unchanged. Neither transfer archive
+contains the source trajectories required to rerun this diagnostic locally.
 
 ## Revision decision
 
