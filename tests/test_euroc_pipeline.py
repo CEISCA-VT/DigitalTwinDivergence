@@ -82,7 +82,7 @@ class EuRoCTests(unittest.TestCase):
         stamps = np.arange(3000,dtype=np.int64)*10_000_000
         poses = np.repeat(np.eye(4)[None],len(stamps),axis=0)
         poses[:,0,3] = stamps/1e10
-        poses[:,:3,:3] = Rotation.from_euler("z",stamps/1e10).as_matrix()
+        poses[:,:3,:3] = Rotation.from_euler("z",(stamps/1e10)[:,None]).as_matrix()
         world_change = np.eye(4)
         world_change[:3,:3] = Rotation.from_euler("xyz",[.2,.1,-.3]).as_matrix()
         world_change[:3,3] = [3,2,1]
@@ -203,7 +203,7 @@ class EuRoCTests(unittest.TestCase):
         stamps = np.rint(t*1e9).astype(np.int64)
         x,y,heading = .2*t+.005*t*t, .3*np.sin(t/4), .01*t
         poses = np.repeat(np.eye(4)[None],len(t),axis=0)
-        poses[:,:3,:3] = Rotation.from_euler("z",heading).as_matrix()
+        poses[:,:3,:3] = Rotation.from_euler("z",heading[:,None]).as_matrix()
         poses[:,0,3],poses[:,1,3] = x,y
         source = dict(timestamp_ns=stamps,availability_ns=stamps,pose=poses,sensor_valid=np.ones(len(t),bool))
         ref = dict(timestamp_ns=stamps,pose=poses,valid_intervals=np.ones(len(t)-1,bool))
