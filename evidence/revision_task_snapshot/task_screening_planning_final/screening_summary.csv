@@ -1,0 +1,7 @@
+policy,method,accepted,false,qualified,cases,risk
+buffered_alert,logistic,0,0,35,120,
+buffered_alert,surface,0,0,35,120,
+buffered_alert,tree,0,0,35,120,
+direct_position,logistic,0,0,17,120,
+direct_position,surface,0,0,17,120,
+direct_position,tree,0,0,17,120,

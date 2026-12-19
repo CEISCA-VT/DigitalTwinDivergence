@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "bank": "e0d45e1b0099ed22317c677546eb3d98ca5d8089d3bd040141a3d52d6ce983c3",
+  "code": "f1e4d86656ef0dbf92bc986403b8053617c08e4feb46a2cad33d61eff4de42fe",
+  "protocol": "causal source; 100ms processing; asynchronous query; held receiver; task event and 3.5m warning region",
+  "screening": "outer-excluded sources; nine-sequence cross-fit cutoff maximizing development acceptance with zero observed false approvals; no risk guarantee",
+  "planning": "offline reference-informed one shared schedule across three seeds; rates 1/2/5/10Hz in 10s source blocks; fixed 50ms added delay; 10Hz prefix before 30s excluded from costs",
+  "independent_unit": "physical recording",
+  "outputs": {
+    "labels_per_seed.csv": "06656f727998ec1cf71e53c3a92fefd26cbb0833b83a28e9ccdbc0921d87c029",
+    "nested_task_labels.csv": "a6285cdda6a7c69757fe828a017b46fd9eaba22876f5cbd57f70106e17655ec9",
+    "planning.csv": "0ec53c29241c95d53b21b6559a5d145e60d8a11b5c4fe99b9b2424041a0028a0",
+    "planning_fixed_controls.csv": "351a8add7e8f59671ada0ebc811227511366fb7f6e06f9401ec1ea95ed292695",
+    "recovery.csv": "bcb3c840cb7816e52b6001068d6b2984912fcebb858cd095fe4bfa5027cf2071",
+    "screening_per_recording.csv": "39d0b423faec16f6801ba68001a2eb0ddbf23a8a04f75da7927138101af5b62a",
+    "screening_predictions.csv": "d4eb10ea43f0139942b947927729643f6da13f6cfdc1f8ca39969b3631b64ffd",
+    "screening_score_thresholds.csv": "82fd85fd8522e69ee34cbbce44a94424e06fedeb382bb61ce91773c86ce36134",
+    "screening_summary.csv": "97be085f4a0028d6b1c060edb533b41ecfb71333e0aa71ce8fcf03dcb7b3012e"
+  }
+}

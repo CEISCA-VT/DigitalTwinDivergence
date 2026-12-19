@@ -6,10 +6,10 @@ description of the newly consolidated revision evidence yet.
 
 ## Frozen decisions
 
-The machine-readable protocol is `configs/revision_primary_protocol.json`.
-This is a post-analysis freeze for the rewrite, not retrospective
-preregistration. It preserves the existing application scenario rather
-than choosing requirements to maximize passes.
+The base replay protocol is `configs/revision_primary_protocol.json`.
+For the work-area task, the current [task configuration](../configs/revision_task_acceptance.json)
+supersedes its sample-level acceptance rule. Both are post-analysis
+freezes for the rewrite, not prospective preregistration.
 
 - Primary i2Nav source: saved past-only learned corrections with the original
   GNSS-aided EKF where GNSS is available. The genuine source ablation disables
@@ -20,10 +20,12 @@ than choosing requirements to maximize passes.
   3.5-m buffer, 1-s deadline, 0.1-s actuation allowance, 0.5-m position tolerance.
 - Derived asynchronous age limit: 0.7 s after reserving the worst 0.2-s query
   gap. Processing and network delay count toward age, not as extra allowances.
-- Study acceptance: 95% joint satisfaction, 95% observability, 1-s maximum
-  failure episode. These are declared quality choices, not industry standards
-  or guaranteed alert probabilities. No operator-approved event miss limit is
-  established. Report actual events separately.
+- Work-area task acceptance: every observed entry warned within 0.9 s,
+  no warning query more than 3.5 m outside the zone, complete evidence,
+  and both entry and outside-buffer exposure. All three seeds must succeed.
+  Sample-level state metrics remain diagnostics for this application. The
+  previous 95% joint/observability and 1-s burst rule belongs to the historical
+  state-contract analysis; do not reuse it as task acceptance.
 - EuRoC: measured OpenVINS release times, asynchronous queries and zero
   reference shift as the primary slice; aligned-query and reference-shift
   results are sensitivity analyses. MAV contracts remain platform-specific.
@@ -32,6 +34,10 @@ than choosing requirements to maximize passes.
 
 | Question | Current evidence directory | Explanation |
 | --- | --- | --- |
+| Which recordings satisfy the two-sided alert task? | [Task outcomes](../evidence/revision_task_snapshot/entry_task_criteria_warning_region/per_recording.csv) | [Warning-region report](entry_task_warning_region_results.md) |
+| Does changing delivery restore task success? | [Paired recovery ledger](../evidence/revision_task_snapshot/task_screening_planning_final/recovery.csv) | [Task experiments](task_screening_planning_results.md) |
+| Can an offline schedule meet the task with fewer updates? | [Planner results and fixed controls](../evidence/revision_task_snapshot/task_screening_planning_final) | [Task experiments](task_screening_planning_results.md) |
+| Can strict task success be predicted on new recordings? | [Nested screening](../evidence/revision_task_snapshot/task_screening_planning_final/screening_summary.csv) and [prefix results](../evidence/revision_task_snapshot/task_screening_prefix_diagnosis_final/summary.csv) | [Screening diagnosis](task_screening_diagnosis.md) |
 | Does GNSS improve the same source model? | `results/gnss_ablation_exact` | `docs/gnss_ablation_exact.md` |
 | Where do source/reference/timing effects enter? | `results/source_receiver_revision_audit_final` | `docs/source_receiver_revision_audit.md` |
 | How does an established error-aware update rule behave? | `results/error_aware_alert_comparison` | `docs/error_aware_alert_comparison.md` |
@@ -48,6 +54,21 @@ Full raw datasets, model checkpoints, and most `results/` artifacts are not
 shipped in Git. This snapshot is analysis evidence, not an end-to-end archive.
 The environment-held-out task directories still require the preserved Falcon
 bank for independent retraining/replay auditing.
+
+The separate [task snapshot](../evidence/revision_task_snapshot) contains the
+latest checked tables, per-fold predictions, nine planner action files, and
+their hashes. On a checkout without the raw banks, run
+`python -m scripts.freeze_task_evidence --verify-only` to verify it.
+To rebuild from local experiment outputs and replay the saved schedules
+against source trajectories, run
+`python -m scripts.freeze_task_evidence --output results/task_snapshot_repeat`.
+
+Use the task snapshot for rewrite figures: buffered GNSS-aided task passes
+are 4/10 ideal, 5/10 practical, and 1/10 degraded. Four recover from degraded
+to ideal, five fail both, and one passes degraded only. Buffered planning
+qualifies six recordings with median 44.0% savings versus the best qualifying
+fixed rate on those six. Task screening selects no settings at the development
+criterion; adding prefix features did not establish a reliable improvement.
 
 ## How to interpret the consolidated results
 

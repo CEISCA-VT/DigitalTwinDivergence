@@ -1,0 +1,13 @@
+source,condition,policy,fail,pass
+gnss_aided,degraded,buffered_alert,9,1
+gnss_aided,degraded,direct_position,9,1
+gnss_aided,ideal,buffered_alert,6,4
+gnss_aided,ideal,direct_position,7,3
+gnss_aided,practical,buffered_alert,5,5
+gnss_aided,practical,direct_position,8,2
+gnss_free,degraded,buffered_alert,10,0
+gnss_free,degraded,direct_position,10,0
+gnss_free,ideal,buffered_alert,10,0
+gnss_free,ideal,direct_position,10,0
+gnss_free,practical,buffered_alert,10,0
+gnss_free,practical,direct_position,10,0

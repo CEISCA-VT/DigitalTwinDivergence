@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "study": "Exploratory follow-up motivated by observed earlier failure, not untouched confirmatory test",
+  "inputs": "first 30s only, source sensor inputs, model corrections, source displacement and contemporaneous GNSS metadata; no reference features",
+  "cutoff": "unchanged zero observed false-development approval rule",
+  "source_bank_sha256": "e0d45e1b0099ed22317c677546eb3d98ca5d8089d3bd040141a3d52d6ce983c3",
+  "labels_sha256": "a6285cdda6a7c69757fe828a017b46fd9eaba22876f5cbd57f70106e17655ec9",
+  "outputs": {
+    "development_selected_method.csv": "47ace4d1356a8f010c8b01fd1479603e23b19edb2378071aba8a637569921073",
+    "per_recording.csv": "5ca803b4232b6c08d3995ff4cb4ca33b55f5862492e174ba9dd542c0eec8176f",
+    "predictions.csv": "06133f41c4542b1b2f1e84ce2d47fe889edbba0bc701d47209543f6cbcd2a51d",
+    "prefix_features.csv": "9bfa1334dcd7f8c76698c38e4653d0fe830feccf497b4cc280411d86993753d7",
+    "summary.csv": "b4366ca5770af3861a09c22999d05f75dd9eea600b12cded3098ca8df8debabf"
+  }
+}

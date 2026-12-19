@@ -1,0 +1,17 @@
+{
+  "schema": "revision_task_acceptance_v1",
+  "base_protocol": "configs/revision_primary_protocol.json",
+  "scope": "Post-analysis freeze for sampled virtual work-area entry monitoring only; not certification or preregistration",
+  "warning_deadline_s_after_entry": 0.9,
+  "response_deadline_s": 1.0,
+  "actuation_reserve_s": 0.1,
+  "permitted_approach_buffer_m": 3.5,
+  "maximum_late_entries": 0,
+  "maximum_absent_entry_warnings": 0,
+  "maximum_outside_buffer_warning_queries": 0,
+  "require_complete_evidence": true,
+  "require_entry_and_outside_buffer_exposure": true,
+  "seed_rule": "All three model seeds must meet the task criteria; recording is the independent unit",
+  "state_metrics": "Physical error, freshness, observability, joint satisfaction and failure duration remain diagnostics; the previous 95%/95%/1-s rule does not determine this task outcome",
+  "snapshot": "evidence/revision_task_snapshot"
+}

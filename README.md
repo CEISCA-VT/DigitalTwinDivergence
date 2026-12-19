@@ -12,6 +12,8 @@ offline planning study.
 **For the current journal revision, start with [the revision evidence guide](docs/REVISION_START_HERE.md).**
 It defines the frozen protocol, maps the experiments to result directories,
 and explains the compact, versioned tables in `evidence/revision_snapshot/`.
+The latest event-based task results and audited schedule witnesses are in
+[`evidence/revision_task_snapshot/`](evidence/revision_task_snapshot/).
 The manuscript and older submission notes have not yet been rewritten to
 incorporate all of this evidence.
 

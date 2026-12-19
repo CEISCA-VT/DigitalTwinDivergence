@@ -1,0 +1,9 @@
+policy,method,accepted,false,qualified,cases,risk
+buffered_alert,prefix_logistic_c01,5,5,35,120,1.0
+buffered_alert,prefix_logistic_c1,3,3,35,120,1.0
+buffered_alert,prefix_tree_d2,0,0,35,120,
+buffered_alert,prefix_tree_d3,0,0,35,120,
+direct_position,prefix_logistic_c01,0,0,17,120,
+direct_position,prefix_logistic_c1,0,0,17,120,
+direct_position,prefix_tree_d2,0,0,17,120,
+direct_position,prefix_tree_d3,0,0,17,120,

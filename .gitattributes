@@ -3,6 +3,8 @@
 
 # Snapshot hashes refer to exact bytes, independent of checkout platform.
 /evidence/revision_snapshot/** -text whitespace=cr-at-eol
+/evidence/revision_task_snapshot/** -text whitespace=cr-at-eol
+/scripts/task_screening_planning.py -text whitespace=cr-at-eol
 
 # Preserve the bytes used by the delivery-feasibility provenance audit.
 /DigitalTwin/analysis/delivery_feasibility.py text eol=lf
