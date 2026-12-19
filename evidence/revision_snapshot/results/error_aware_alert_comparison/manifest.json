@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "literature": "https://mural.maynoothuniversity.ie/id/eprint/1348/",
+  "method": "First-order spatial divergence trigger; 0.7s heartbeat adaptation; not a full PBS reproduction",
+  "source": "Saved causal GNSS-aided source; no additional OEM7 correction",
+  "processing_ms": 100,
+  "network": "deterministic matched delays, no loss or acknowledgement",
+  "receiver": "first-order extrapolation for ALL methods; sender mirrors last sent state",
+  "primary_threshold_m": 0.5,
+  "threshold_rationale": "same spatial resolution as declared task, not fitted to outcomes",
+  "statistical_unit": "physical recording; three seeds and virtual boundaries are repeated observations",
+  "bank_sha256": "e0d45e1b0099ed22317c677546eb3d98ca5d8089d3bd040141a3d52d6ce983c3",
+  "artifacts": {
+    "per_recording.csv": "c49081959f1299fb42121da9140dabeeb46d006fde570c986816748c70927d42",
+    "per_seed.csv": "e6fe549e1e161c5d1aa33bc834f36f4d26da2111b6444dbbf2dc8619d6019f05",
+    "summary.csv": "baf60962ee49b6a68f2aaec52e2b810290e79bdf699b1fc8e489d71250edd5de"
+  }
+}

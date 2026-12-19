@@ -1,6 +1,9 @@
 *.sh text eol=lf
 *.sbatch text eol=lf
 
+# Snapshot hashes refer to exact bytes, independent of checkout platform.
+/evidence/revision_snapshot/** -text
+
 # Preserve the bytes used by the delivery-feasibility provenance audit.
 /DigitalTwin/analysis/delivery_feasibility.py text eol=lf
 /DigitalTwin/analysis/service_timing_budget_study.py text eol=lf

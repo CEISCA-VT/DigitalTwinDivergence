@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "method": "Original EKF evaluator; identical saved motion corrections, covariance multipliers, initial reference pose; GNSS only toggle",
+  "reference_registration": "Original first quality-fix reference alignment retained in aided replay; three post-start anchors precede scoring warmup",
+  "source_bank_sha256": "e0d45e1b0099ed22317c677546eb3d98ca5d8089d3bd040141a3d52d6ce983c3",
+  "protocol": "asynchronous queries, 100ms processing, held receiver, 0.7s age, frozen task requirements",
+  "independent_unit": "physical recording; seeds aggregated within recording",
+  "outputs": {
+    "alerts_per_seed.csv": "066e2550aa3d153e01cf2a7c75a76ec96c03e1885e125e8ff520729359b362b3",
+    "alert_summary.csv": "7cffd70c42d82dcf507dadd0f5eaa0afa63611bc2fb21daa3f608f08e4ef2d7b",
+    "replay_checks.csv": "c43f5c1f77759622d952822eb4e7576a042ceaf26904a59d3a01c6869fe3b677",
+    "source_per_recording.csv": "0b91a90ae221f3a9c02c680c49a2b52a495a192b94cbe0f37aeb2b022ff421c2",
+    "source_per_seed.csv": "a6ba9b463c5fb8b14ff2949c14e05a75c0e2bf9b22b4ce00fc0cc5b2b449ebd3",
+    "task_per_seed.csv": "85e4692cc8b27e9b616d658fc81d66ab5af0c3fbc804c506ccbfa9c2b07a1e53"
+  }
+}

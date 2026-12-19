@@ -1,0 +1,26 @@
+analysis,contrast,recordings,mean_difference,lower_95,upper_95
+source_rmse_m,GNSS aided minus GNSS free,10,-9.526940627975373,-14.105641053888736,-5.198151843055557
+alert_miss_fraction_degraded_buffered_alert,GNSS aided minus GNSS free,10,-0.1638209504608107,-0.2358745647965583,-0.09043968715047249
+alert_miss_fraction_degraded_direct_position,GNSS aided minus GNSS free,10,-0.06872966702923049,-0.22347964038813933,0.10894012705656957
+alert_miss_fraction_ideal_buffered_alert,GNSS aided minus GNSS free,10,-0.1466990054809197,-0.21041938997821352,-0.0823036398467433
+alert_miss_fraction_ideal_direct_position,GNSS aided minus GNSS free,10,-0.12757973983363127,-0.26731250446205473,0.035105727073438085
+alert_miss_fraction_practical_buffered_alert,GNSS aided minus GNSS free,10,-0.15437119646292632,-0.2217851100126874,-0.08582703789911768
+alert_miss_fraction_practical_direct_position,GNSS aided minus GNSS free,10,-0.1174166068226391,-0.267754917184265,0.05876231527093592
+comparator_0ms_buffered_alert_miss_fraction,dead reckoning minus fixed 5Hz,10,0.00014339068960916856,-0.0029178338001867366,0.0026944110977724202
+comparator_0ms_buffered_alert_rate_hz,dead reckoning minus fixed 5Hz,10,-3.5696758348848157,-3.571358651724317,-3.5676683556670743
+comparator_0ms_buffered_alert_joint_satisfaction,dead reckoning minus fixed 5Hz,10,-0.05972707179848308,-0.09593700206135264,-0.02388989600006683
+comparator_0ms_direct_position_miss_fraction,dead reckoning minus fixed 5Hz,10,-0.004315059357076159,-0.011691343203948231,0.0013605442176870652
+comparator_0ms_direct_position_rate_hz,dead reckoning minus fixed 5Hz,10,-3.5696758348848157,-3.571358651724317,-3.5676683556670743
+comparator_0ms_direct_position_joint_satisfaction,dead reckoning minus fixed 5Hz,10,-0.05972707179848308,-0.09593700206135264,-0.02388989600006683
+comparator_50ms_buffered_alert_miss_fraction,dead reckoning minus fixed 5Hz,10,0.00014339068960919076,-0.0029178338001867145,0.0026944110977724423
+comparator_50ms_buffered_alert_rate_hz,dead reckoning minus fixed 5Hz,10,-3.5696758348848157,-3.571358651724317,-3.5676683556670743
+comparator_50ms_buffered_alert_joint_satisfaction,dead reckoning minus fixed 5Hz,10,-0.08894836648675111,-0.14290142992166235,-0.0356153680822884
+comparator_50ms_direct_position_miss_fraction,dead reckoning minus fixed 5Hz,10,-0.004315059357076159,-0.011691343203948231,0.0013605442176870652
+comparator_50ms_direct_position_rate_hz,dead reckoning minus fixed 5Hz,10,-3.5696758348848157,-3.571358651724317,-3.5676683556670743
+comparator_50ms_direct_position_joint_satisfaction,dead reckoning minus fixed 5Hz,10,-0.08894836648675111,-0.14290142992166235,-0.0356153680822884
+comparator_200ms_buffered_alert_miss_fraction,dead reckoning minus fixed 5Hz,10,0.000796985460851013,-0.002891156462585026,0.0046018407362945326
+comparator_200ms_buffered_alert_rate_hz,dead reckoning minus fixed 5Hz,10,-3.5696758348848157,-3.571358651724317,-3.5676683556670743
+comparator_200ms_buffered_alert_joint_satisfaction,dead reckoning minus fixed 5Hz,10,-0.1785145133277978,-0.2860211253462179,-0.07214931668991627
+comparator_200ms_direct_position_miss_fraction,dead reckoning minus fixed 5Hz,10,-0.0020541549953314747,-0.007796451914098982,0.0022875816993463962
+comparator_200ms_direct_position_rate_hz,dead reckoning minus fixed 5Hz,10,-3.5696758348848157,-3.571358651724317,-3.5676683556670743
+comparator_200ms_direct_position_joint_satisfaction,dead reckoning minus fixed 5Hz,10,-0.1785145133277978,-0.2860211253462179,-0.07214931668991627

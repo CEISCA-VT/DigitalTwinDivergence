@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "processing_latency_ms": 100.0,
+  "independent_transfer_units": "four environment groups",
+  "training": "held environment excluded from V1/V2, normalization and checkpoint selection",
+  "selection": "inner leave-one-development-recording-out scores; no held-environment labels"
+}

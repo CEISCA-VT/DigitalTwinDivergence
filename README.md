@@ -9,6 +9,12 @@ offline planning study.
 
 ## Paper package
 
+**For the current journal revision, start with [the revision evidence guide](docs/REVISION_START_HERE.md).**
+It defines the frozen protocol, maps the experiments to result directories,
+and explains the compact, versioned tables in `evidence/revision_snapshot/`.
+The manuscript and older submission notes have not yet been rewritten to
+incorporate all of this evidence.
+
 - Manuscript source: `manuscript/main.tex`
 - Bibliography: `manuscript/ref.bib`
 - Figures used by the manuscript: `manuscript/figures/`

@@ -1,0 +1,11 @@
+sequence,gnss_source,anchor_offset_s,anchor_after_source_start,reference_used_for_registration,gnss_file_rows
+building00,OEM719_RTK,-27.100000000000364,False,True,1244.0
+building01,OEM719_RTK,-31.100000000000364,False,True,1525.0
+building02,OEM719_RTK,0.20000000001164153,True,True,1872.0
+parking00,OEM719_RTK,-46.10000000000582,False,True,1224.0
+parking01,NONE,,False,False,
+parking02,NONE,,False,False,
+playground00,OEM719_RTK,0.6000000000058208,True,True,1326.0
+street00,OEM719_RTK,-27.10000000000582,False,True,1401.0
+street01,OEM719_RTK,0.6999999999970896,True,True,1248.0
+street02,OEM719_RTK,-15.10000000000582,False,True,1487.0

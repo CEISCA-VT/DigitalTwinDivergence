@@ -1,0 +1,104 @@
+{
+  "status": "complete",
+  "provenance": {
+    "estimator": "OpenVINS ov_msckf run_subscribe_msckf, euroc_mav configuration",
+    "estimator_commit": "69488123ed9362dd44b6f28e7f4680abbff1442b",
+    "config_sha256": "b706f0082106e49e20c3292147d238b7e225b0df414106b9d4ac009bbb123f3b",
+    "config_files_sha256": {
+      "config/euroc_mav/estimator_config.yaml": "b706f0082106e49e20c3292147d238b7e225b0df414106b9d4ac009bbb123f3b",
+      "config/euroc_mav/kalibr_imucam_chain.yaml": "b9e11b7bcda102f7c8c384c97318d67f3916b58942f9073722f83c22bd7073f7",
+      "config/euroc_mav/kalibr_imu_chain.yaml": "408ea8b60b5f9e7c8251e6d302f04c0675bfefdd31229bb1afd139bc8f4a0287"
+    },
+    "timing_capture": "monotonic ROS pose callback mapped to 1x EuRoC dataset clock",
+    "ground_truth_subscription": "none",
+    "replay_mode": "causal_realtime_1x"
+  },
+  "source_info": [
+    {
+      "flight": "V1_01_easy",
+      "source_csv_sha256": "2673e24fb5424d591f6c874f9cdc635defedce6c99e31c3be72a24ccfe02c6a1",
+      "input_rows": 2800,
+      "prepared_source_rows": 1436,
+      "matched_source_rows": 1391,
+      "first_matched_timestamp_ns": 1403715278864458084,
+      "matched_fraction": 0.9686629526462396,
+      "sampling": "first estimator output within each prepared 100-ms source interval; actual sensor and release timestamps retained",
+      "median_processing_s": 0.047225899,
+      "p95_processing_s": 0.059675482,
+      "alignment": "first available VIO pose to one reference body pose; no trajectory fit"
+    },
+    {
+      "flight": "V1_02_medium",
+      "source_csv_sha256": "268a1770920a16bde2df64b9df87b8b2a24342941c7b182d63dd614c784630ab",
+      "input_rows": 1611,
+      "prepared_source_rows": 836,
+      "matched_source_rows": 797,
+      "first_matched_timestamp_ns": 1403715528867326736,
+      "matched_fraction": 0.9533492822966507,
+      "sampling": "first estimator output within each prepared 100-ms source interval; actual sensor and release timestamps retained",
+      "median_processing_s": 0.045207506,
+      "p95_processing_s": 0.057764716,
+      "alignment": "first available VIO pose to one reference body pose; no trajectory fit"
+    },
+    {
+      "flight": "V1_03_difficult",
+      "source_csv_sha256": "379aa4391857ed9879954fb91574ea45557a5fe3b63cd8e77dd516a5373c3ba6",
+      "input_rows": 2005,
+      "prepared_source_rows": 1047,
+      "matched_source_rows": 994,
+      "first_matched_timestamp_ns": 1403715893777725458,
+      "matched_fraction": 0.9493791786055397,
+      "sampling": "first estimator output within each prepared 100-ms source interval; actual sensor and release timestamps retained",
+      "median_processing_s": 0.0413344255,
+      "p95_processing_s": 0.0474206986,
+      "alignment": "first available VIO pose to one reference body pose; no trajectory fit"
+    },
+    {
+      "flight": "V2_01_easy",
+      "source_csv_sha256": "f605251c311f4f53499a7e59562a9bbc2e80c165b38e2eaa7999d1769c4533df",
+      "input_rows": 2182,
+      "prepared_source_rows": 1120,
+      "matched_source_rows": 1084,
+      "first_matched_timestamp_ns": 1413393217155760288,
+      "matched_fraction": 0.9678571428571429,
+      "sampling": "first estimator output within each prepared 100-ms source interval; actual sensor and release timestamps retained",
+      "median_processing_s": 0.0456544635,
+      "p95_processing_s": 0.0575698287,
+      "alignment": "first available VIO pose to one reference body pose; no trajectory fit"
+    },
+    {
+      "flight": "V2_02_medium",
+      "source_csv_sha256": "e97137bfb0f01f8910af3531d3989949ed060109b588766703601b956e171f5a",
+      "input_rows": 2268,
+      "prepared_source_rows": 1155,
+      "matched_source_rows": 1128,
+      "first_matched_timestamp_ns": 1413393890008870363,
+      "matched_fraction": 0.9766233766233766,
+      "sampling": "first estimator output within each prepared 100-ms source interval; actual sensor and release timestamps retained",
+      "median_processing_s": 0.0446323035,
+      "p95_processing_s": 0.051308513099999994,
+      "alignment": "first available VIO pose to one reference body pose; no trajectory fit"
+    },
+    {
+      "flight": "V2_03_difficult",
+      "source_csv_sha256": "e0145fc0dad3ff993a19338b9ca1e1170793fc9151dcbdd18a57afe8385c762b",
+      "input_rows": 1806,
+      "prepared_source_rows": 1149,
+      "matched_source_rows": 1103,
+      "first_matched_timestamp_ns": 1413394887352042437,
+      "matched_fraction": 0.9599651871192341,
+      "sampling": "first estimator output within each prepared 100-ms source interval; actual sensor and release timestamps retained",
+      "median_processing_s": 0.04668374,
+      "p95_processing_s": 0.062484068299999994,
+      "alignment": "first available VIO pose to one reference body pose; no trajectory fit"
+    }
+  ],
+  "contracts_sha256": "17147abbd252a322c72f13b61e59cdf1719ccff583061e5371d9b63e68ca4d61",
+  "prepared": "six audited Vicon-room flights",
+  "independent_unit": "physical flight",
+  "output_sha256": {
+    "per_flight_metrics.csv": "4cf97dc35dfbbeea3c9aa805cca4ec2224ea20208d3fa4f3f919d9aea36f72ef",
+    "delivery_ledger.csv": "57a17bb29f3f6d0dbead8b1c4585744992b23fece0ab2574757f05ce6f267ccd",
+    "delivery_ledger_without_V1_01.csv": "c576227397aa0d4963321ee68675e7b42606aa0f7a5cb5a26105215a84eaad85"
+  }
+}

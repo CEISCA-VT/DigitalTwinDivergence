@@ -1,0 +1,46 @@
+{
+  "schema": "revision_primary_protocol_v1",
+  "freeze_scope": "Analysis and rewrite freeze after results were observed; not prospective preregistration",
+  "primary_i2nav": {
+    "source": "causal_backward outer-test saved motion corrections, original GNSS-aided EKF where GNSS exists",
+    "source_comparison": "same original EKF with GNSS enabled versus disabled; known initial pose shared",
+    "processing_ms": 100,
+    "processing_basis": "declared sensitivity setting, not measured hardware latency",
+    "query": "uniform random within consecutive 100-ms slots, seed 20261216",
+    "maximum_query_gap_s": 0.2,
+    "receiver": "hold",
+    "delivery": {"ideal": [10, 0], "practical": [5, 50], "degraded": [2, 200]},
+    "delivery_units": ["Hz", "ms"],
+    "independent_unit": "physical recording; aggregate seeds within recording"
+  },
+  "task": {
+    "name": "non-certified restricted-work-area entry monitoring using virtual boundaries",
+    "declared_inputs": {"maximum_speed_mps": 3, "spatial_buffer_m": 3.5, "alert_deadline_s": 1, "actuation_budget_s": 0.1, "position_tolerance_m": 0.5},
+    "derived_age_s": 0.7,
+    "derivation": "(spatial_buffer-position_tolerance)/maximum_speed - maximum_query_gap - actuation_budget",
+    "study_acceptance": {"joint_satisfaction": 0.95, "observability": 0.95, "maximum_failure_episode_s": 1},
+    "acceptance_basis": "declared monitoring-quality requirements, not an industry standard or calibrated alert-success probability",
+    "application_event_acceptance_threshold": null,
+    "event_threshold_note": "No operator-approved missed-alert/false-alarm tolerance established; report outcomes rather than invent acceptance",
+    "warning_metric": "outside-zone alert query fraction; includes intended buffered pre-entry warnings"
+  },
+  "comparator": {
+    "method": "first-order dead-reckoning spatial-divergence trigger adapted from Kenny et al. ISSC 2006",
+    "primary_trigger_m": 0.5,
+    "sensitivity_trigger_m": [0.25, 1],
+    "heartbeat_s": 0.7,
+    "receiver": "first-order prediction for all comparator arms",
+    "network": "matched deterministic delay; no loss/feedback",
+    "scope": "separate predictor protocol, not interchangeable with primary held-receiver outcomes; not full reproduction of PBS"
+  },
+  "euroc": {
+    "source": "OpenVINS six Vicon-room flight captures",
+    "processing": "measured callback-mapped state release timestamps",
+    "primary_query": "asynchronous",
+    "reference_shift_ms": 0,
+    "contracts": "configs/euroc_study.json",
+    "independent_unit": "flight",
+    "scope": "framework application to aerial platform, not ground-robot task validation"
+  },
+  "historical": "Centered/buffered i2Nav, extra OEM7 correction, and threshold-selection diagnostics remain sensitivity or historical evidence, not interchangeable primary results"
+}
