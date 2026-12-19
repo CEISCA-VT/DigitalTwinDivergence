@@ -70,7 +70,7 @@ def run(out):
     manifest = dict(status='complete',scope='compact analysis snapshot, not raw dataset or complete training archive',
         input_sha256=inputs,bootstrap='10000 paired physical-recording resamples; descriptive percentile intervals; no multiplicity adjustment',
         seed=20261216,primary_protocol='configs/revision_primary_protocol.json',
-        outputs={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in out.rglob('*') if p.is_file()})
+        outputs={p.relative_to(out).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in out.rglob('*') if p.is_file()})
     (out/'snapshot_manifest.json').write_text(json.dumps(manifest,indent=2))
     print(pd.DataFrame(comparisons).to_string(index=False))
 

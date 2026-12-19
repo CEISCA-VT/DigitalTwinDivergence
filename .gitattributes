@@ -2,7 +2,7 @@
 *.sbatch text eol=lf
 
 # Snapshot hashes refer to exact bytes, independent of checkout platform.
-/evidence/revision_snapshot/** -text
+/evidence/revision_snapshot/** -text whitespace=cr-at-eol
 
 # Preserve the bytes used by the delivery-feasibility provenance audit.
 /DigitalTwin/analysis/delivery_feasibility.py text eol=lf
