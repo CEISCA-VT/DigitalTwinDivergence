@@ -96,6 +96,12 @@ contains the source trajectories required to rerun this diagnostic locally.
 
 ## Revision decision
 
+This decision applies to the earlier trained-correction EuRoC source bank.
+The subsequently completed causal OpenVINS source produces different
+qualification outcomes under the same predeclared contracts. See
+`docs/euroc_openvins_result_audit.md` for that six-flight result. Do not
+combine the two source banks' case counts.
+
 This completed EuRoC experiment supports a **negative** but useful observation:
 the framework distinguishes observable failure from qualification and shows
 that improving network delivery need not overcome source-stage delay or
@@ -104,16 +110,9 @@ cross-platform qualification/recovery demonstration that would most directly
 answer a generality objection. Do not relax the predeclared thresholds after
 seeing these outcomes and then present them as confirmatory.
 
-For stronger EuRoC evidence, evaluate an independently implemented causal
-visual-inertial source such as [OpenVINS](https://docs.openvins.com/gs-tutorial.html)
-with its [EuRoC configuration](https://github.com/rpng/open_vins/tree/master/config/euroc_mav).
-Its source trajectory must be produced from camera/IMU data without reading
-post-initial reference values. Record actual state publication times, or use
-one clearly declared, sustainable availability model. Audit frame alignment,
-initialization, reference independence, missing estimates, and whole-flight
-results before replaying the same frozen service contracts and paired delivery
-conditions. There is no reason to retrain i2Nav's model or claim weight transfer.
-If that source cannot be produced and audited in time, retain the existing
-UGV01 position-only evidence as the bounded second-platform example and state
-the EuRoC negative result separately rather than treating either as full
-cross-platform validation of all services.
+That proposed OpenVINS follow-up has now been run and audited on all six
+flights, with actual ROS callback-based availability times. It gives
+positive and negative service outcomes rather than turning the earlier
+source bank into a positive result. UGV01 remains a separate position-only
+study. Neither EuRoC source transfers i2Nav model weights or validates the
+ground-robot work-area task.

@@ -100,6 +100,11 @@ python -m scripts.evaluate_environment_holdout \
 ## Verification performed locally
 
 The original pilot excluded all three building recordings upstream and produced
-one independently replay-verified V2 trajectory. The full bank has not been run
-locally. Unit tests exercise all 120 splits, legacy split compatibility, rejection
-of invalid exclusions, test-label isolation, and refusal of partial banks.
+one independently replay-verified V2 trajectory. The full bank was run on
+Falcon, not locally. Its imported audit records 120/120 PASS tasks, and the
+screening evidence manifest reports `complete`. Only the audit and summary
+artifacts are present in this local copy, so individual training-task files
+cannot be rehashed or independently replayed here. Unit tests exercise all
+120 splits, legacy split compatibility, rejection of invalid exclusions,
+test-label isolation, and refusal of partial banks. See
+`docs/revision_evidence_freeze.md` for the result and its scope.

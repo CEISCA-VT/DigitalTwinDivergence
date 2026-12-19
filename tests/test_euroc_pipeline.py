@@ -100,7 +100,7 @@ class EuRoCTests(unittest.TestCase):
             result = data.processed_reference_diagnostic(mav,stamps,poses,np.ones(len(stamps)-1,bool))
             self.assertFalse(result["requires_review"])
             self.assertLess(result["p95_rotation_difference_deg"],1e-8)
-            processed[:,:3,:3] = processed[:,:3,:3] @ Rotation.from_euler("x",(stamps/1e9*.15)[:,None]).as_matrix()
+            processed[:,:3,:3] = processed[:,:3,:3] @ Rotation.from_euler("x",stamps/1e9*.15).as_matrix()
             write_reference()
             result = data.processed_reference_diagnostic(mav,stamps,poses,np.ones(len(stamps)-1,bool))
             self.assertTrue(result["requires_review"])
