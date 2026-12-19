@@ -17,13 +17,23 @@ The latest event-based task results and audited schedule witnesses are in
 The manuscript and older submission notes have not yet been rewritten to
 incorporate all of this evidence.
 
+**Writing the revision:** follow the [section-to-evidence rewrite map](docs/REWRITE_MAP.md).
+The [final matched task comparisons](docs/frozen_task_method_comparison.md)
+and their [versioned tables and schedules](evidence/revision_task_comparison_snapshot/)
+complete the current experimental package. Check these without raw datasets:
+
+```powershell
+python -m scripts.freeze_task_evidence --verify-only
+python -m scripts.freeze_task_comparison --verify-only
+```
+
 - Manuscript source: `manuscript/main.tex`
 - Bibliography: `manuscript/ref.bib`
 - Figures used by the manuscript: `manuscript/figures/`
 - Additional reproducibility details: `manuscript/reproducibility_notes.tex`
 - Paper workflow and manuscript-to-code-to-evidence map: `docs/paper_submission.md`
 
-## Main evidence and code
+## Earlier submission evidence and code
 
 - Centered doubly nested LOSO bank and evidence: `results/doubly_nested_loso_slurm/`
 - Causal backward-difference bank and evidence: `results/doubly_nested_causal_loso_slurm/`

@@ -4,6 +4,10 @@ This is the entry point for writing the revised paper from the audited
 evidence. `manuscript/main.tex` is the working manuscript, not a complete
 description of the newly consolidated revision evidence yet.
 
+For a section-by-section writing map and reviewer-response checklist, open
+[REWRITE_MAP.md](REWRITE_MAP.md). For the three final matched comparisons,
+read [the results report](frozen_task_method_comparison.md).
+
 ## Frozen decisions
 
 The base replay protocol is `configs/revision_primary_protocol.json`.
@@ -41,6 +45,8 @@ freezes for the rewrite, not prospective preregistration.
 | Does GNSS improve the same source model? | `results/gnss_ablation_exact` | `docs/gnss_ablation_exact.md` |
 | Where do source/reference/timing effects enter? | `results/source_receiver_revision_audit_final` | `docs/source_receiver_revision_audit.md` |
 | How does an established error-aware update rule behave? | `results/error_aware_alert_comparison` | `docs/error_aware_alert_comparison.md` |
+| How do scheduling methods compare under the final task criteria? | [Final comparison snapshot](../evidence/revision_task_comparison_snapshot) | [Matched comparison report](frozen_task_method_comparison.md) |
+| Do the original state checks predict the final task outcome? | [Original-contract cross-tabs](../evidence/revision_task_comparison_snapshot/legacy_state_task_summary.csv) | [Matched comparison report](frozen_task_method_comparison.md) |
 | Does the framework apply to an aerial platform? | `results/euroc_openvins_evidence` | `docs/euroc_openvins_result_audit.md` |
 | Does screening transfer across environments? | `results/environment_holdout_evidence` | `docs/environment_building_holdout_diagnosis.md` |
 | What changes under shared-link contention? | `results/revision_matched_network_100ms_final` | `docs/revision_stage2_results.md` |
@@ -69,6 +75,17 @@ to ideal, five fail both, and one passes degraded only. Buffered planning
 qualifies six recordings with median 44.0% savings versus the best qualifying
 fixed rate on those six. Task screening selects no settings at the development
 criterion; adding prefix features did not establish a reliable improvement.
+
+The [final comparison snapshot](../evidence/revision_task_comparison_snapshot)
+adds matched task greedy/optimal schedules, error-triggered controls under hold
+and extrapolation, and original-state-contract versus task cross-tabs. Verify
+it without raw data with `python -m scripts.freeze_task_comparison --verify-only`.
+It reproduces all 60 frozen primary task labels and nine planning optima.
+Task greedy equals optimal cost in all nine feasible recording-policy cases.
+With extrapolation, the error trigger and fixed 1/5 Hz pass the same four
+recordings; fixed 1 Hz uses fewer transmissions than the trigger. Use these
+final task comparisons rather than historical comparator miss fractions when
+reporting final task qualification. Older comparisons remain supporting evidence.
 
 ## How to interpret the consolidated results
 

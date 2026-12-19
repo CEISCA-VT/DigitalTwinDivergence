@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "schedule_witnesses": 18,
+  "seed_replays": 54,
+  "frozen_task_labels_reproduced": 60,
+  "original_optima_reproduced": 9,
+  "policy_seed_rows": 1800
+}
