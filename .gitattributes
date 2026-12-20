@@ -7,6 +7,7 @@
 /evidence/revision_task_comparison_snapshot/** -text whitespace=cr-at-eol
 /evidence/revision_service_diagnostics_snapshot/** -text whitespace=cr-at-eol
 /evidence/revision_final_checks_snapshot/** -text whitespace=cr-at-eol
+/evidence/revision_support_snapshot/** -text whitespace=cr-at-eol
 /scripts/revision_final_checks.py text eol=lf
 /scripts/freeze_final_revision_checks.py text eol=lf
 /scripts/benchmark_i2nav_forward.py text eol=lf

@@ -14,6 +14,7 @@ manuscript and its figures have not been changed by this packaging step.
 | `evidence/revision_task_comparison_snapshot/` | Final matched scheduling, online controls and state/task cross-tabs |
 | `evidence/revision_service_diagnostics_snapshot/` | Exploratory decomposition, movement decisions and retrospective AoII rankings |
 | `evidence/revision_final_checks_snapshot/` | Warning-margin sensitivities, UGV HTTP trace audit and local forward timing |
+| `evidence/revision_support_snapshot/` | Exploratory state screening with GNSS and motion controls, not alert screening |
 | `docs/` | Interpretation, assumptions and reproduction instructions |
 | `scripts/` | Analysis, audit and packaging entry points |
 | `tests/` | Functional and regression tests |
@@ -66,6 +67,14 @@ replacement. In IV-C/V-B, distinguish actual HTTP transaction measurements
 from simulated one-way network conditions. Use forward timing only as local
 implementation context; it does not justify relabeling the assumed 100ms
 as measured. Independent human/second-host reproduction remains unperformed.
+
+In V-D, keep the zero-approval alert result separate. In the state-screening
+table, pair the original 37/149 false recommendations with 9/115 after the
+OEM7 prefix check (original rule when GNSS missing). This removed 28 false
+and six correct recommendations, all on building00 and building01. Describe
+the development maximum in IV and the post-hoc design in V-D. Keep missing-data
+alternatives, motion, receiver disagreement and equivalent-delay checks in the
+supplement. See [support audit](environment_support.md).
 
 ## Compact main-paper displays
 
@@ -127,6 +136,8 @@ python -m scripts.freeze_task_evidence --verify-only
 python -m scripts.freeze_task_comparison --verify-only
 python -m scripts.freeze_service_diagnostics --verify-only
 python -m scripts.freeze_final_revision_checks --verify-only
+python -m scripts.freeze_environment_support --verify-only
+python -m unittest tests.test_environment_support -v
 python -m unittest tests.test_frozen_task_methods tests.test_task_screening_planning -v
 python -m unittest tests.test_service_diagnostics -v
 python -m unittest tests.test_final_revision_checks -v

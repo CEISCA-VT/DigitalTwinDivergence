@@ -54,6 +54,7 @@ freezes for the rewrite, not prospective preregistration.
 | What can existing UGV transport logs and local timing establish? | [HTTP audit](../evidence/revision_final_checks_snapshot/ugv_http_trace_audit.csv) and [forward timing](../evidence/revision_final_checks_snapshot/local_forward_timing.json) | [Final checks](revision_final_checks.md) |
 | Does the framework apply to an aerial platform? | `results/euroc_openvins_evidence` | `docs/euroc_openvins_result_audit.md` |
 | Does screening transfer across environments? | `results/environment_holdout_evidence` | `docs/environment_building_holdout_diagnosis.md` |
+| Can GNSS quality flag unsupported state recommendations? | [Summary](../evidence/revision_support_snapshot/summary.csv), [per recording](../evidence/revision_support_snapshot/per_recording.csv), [motion controls](../evidence/revision_support_snapshot/motion.csv) | [Exploratory support audit](environment_support.md) |
 | What changes under shared-link contention? | `results/revision_matched_network_100ms_final` | `docs/revision_stage2_results.md` |
 | How do planning and online policies compare? | `results/revision_matched_planner_policies_v2` | `docs/revision_stage2_results.md` |
 | What do alternative acceptance thresholds show? | `results/revision_alert_thresholds` | `docs/alert_threshold_justification.md` |
