@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "raw_trajectories_replayed": 60,
+  "frozen_task_labels_reproduced": 120,
+  "decomposition_seed_rows": 180,
+  "motion_seed_rows": 1080,
+  "information_seed_rows": 720,
+  "retrospective_choices_checked": 320,
+  "max_identity_residual": 1.4210854715202004e-14,
+  "auditor_sha256": "5893be92e859f886098eb23796909bcf4233e37c5236f4380542ee00e2112fb0"
+}

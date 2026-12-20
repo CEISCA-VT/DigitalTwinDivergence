@@ -1,0 +1,10 @@
+{
+  "motion": "One-second planar displacement >0.2m means movement; 0.1/0.5m sensitivity, no qualification threshold",
+  "timing": "asynchronous queries; 100ms processing; fixed ideal/practical/degraded conditions",
+  "aoii": "Binary position error >0.5m, linear time since last correct query; mean at queries; left-censored at first query",
+  "zone_aoii": "Binary zone-membership mismatch; averaged across ten virtual boundaries; not warning-policy error",
+  "selection": "Retrospective within-recording metric minimization across three conditions; no online policy or held-out predictive claim",
+  "primary_motion_threshold_m": 0.2,
+  "independent_unit": "physical recording; average seeds within recording",
+  "literature": "https://doi.org/10.1109/TWC.2022.3213227"
+}

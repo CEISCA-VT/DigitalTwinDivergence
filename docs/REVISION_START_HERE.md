@@ -47,6 +47,9 @@ freezes for the rewrite, not prospective preregistration.
 | How does an established error-aware update rule behave? | `results/error_aware_alert_comparison` | `docs/error_aware_alert_comparison.md` |
 | How do scheduling methods compare under the final task criteria? | [Final comparison snapshot](../evidence/revision_task_comparison_snapshot) | [Matched comparison report](frozen_task_method_comparison.md) |
 | Do the original state checks predict the final task outcome? | [Original-contract cross-tabs](../evidence/revision_task_comparison_snapshot/legacy_state_task_summary.csv) | [Matched comparison report](frozen_task_method_comparison.md) |
+| Why can older states have smaller error? | [Source/movement decomposition](../evidence/revision_service_diagnostics_snapshot/decomposition_per_recording.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
+| Can the same twin support a second monitoring decision? | [Movement classification](../evidence/revision_service_diagnostics_snapshot/motion_per_recording.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
+| How do age, error and AoII rank delivery choices? | [Retrospective metric choices](../evidence/revision_service_diagnostics_snapshot/retrospective_metric_choices.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
 | Does the framework apply to an aerial platform? | `results/euroc_openvins_evidence` | `docs/euroc_openvins_result_audit.md` |
 | Does screening transfer across environments? | `results/environment_holdout_evidence` | `docs/environment_building_holdout_diagnosis.md` |
 | What changes under shared-link contention? | `results/revision_matched_network_100ms_final` | `docs/revision_stage2_results.md` |
@@ -86,6 +89,14 @@ With extrapolation, the error trigger and fixed 1/5 Hz pass the same four
 recordings; fixed 1 Hz uses fewer transmissions than the trigger. Use these
 final task comparisons rather than historical comparator miss fractions when
 reporting final task qualification. Older comparisons remain supporting evidence.
+
+The [service-diagnostics snapshot](../evidence/revision_service_diagnostics_snapshot)
+adds the exact source/age error decomposition, a one-second movement decision
+with three resolution thresholds, and retrospective AoII metric rankings.
+Verify it with `python -m scripts.freeze_service_diagnostics --verify-only`.
+These are exploratory additions, not new frozen alert criteria. Include the
+movement contrast and decomposition compactly; keep AoII supporting, without
+claiming an AoII-optimal online policy reproduction or superiority.
 
 ## How to interpret the consolidated results
 

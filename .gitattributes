@@ -5,6 +5,9 @@
 /evidence/revision_snapshot/** -text whitespace=cr-at-eol
 /evidence/revision_task_snapshot/** -text whitespace=cr-at-eol
 /evidence/revision_task_comparison_snapshot/** -text whitespace=cr-at-eol
+/evidence/revision_service_diagnostics_snapshot/** -text whitespace=cr-at-eol
+/scripts/explore_service_diagnostics.py text eol=lf
+/scripts/freeze_service_diagnostics.py text eol=lf
 /scripts/task_screening_planning.py -text whitespace=cr-at-eol
 
 # Preserve the bytes used by the delivery-feasibility provenance audit.

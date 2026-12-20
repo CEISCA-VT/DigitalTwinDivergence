@@ -12,6 +12,7 @@ manuscript and its figures have not been changed by this packaging step.
 | `evidence/revision_snapshot/` | Selected source, network, platform and historical comparison tables |
 | `evidence/revision_task_snapshot/` | Final task outcomes, recovery, nested screening and original planner witnesses |
 | `evidence/revision_task_comparison_snapshot/` | Final matched scheduling, online controls and state/task cross-tabs |
+| `evidence/revision_service_diagnostics_snapshot/` | Exploratory decomposition, movement decisions and retrospective AoII rankings |
 | `docs/` | Interpretation, assumptions and reproduction instructions |
 | `scripts/` | Analysis, audit and packaging entry points |
 | `tests/` | Functional and regression tests |
@@ -46,6 +47,17 @@ of final pagination. References count toward the ten-page target.
 | V-E. Aerial-Platform Evaluation | OpenVINS audit and primary asynchronous, measured-release-time EuRoC outputs; platform-specific contracts. |
 | VI. Discussion and Conclusion | Explain what decisions the framework supports, what the offline certificate establishes and where screening fails. |
 
+Add the source/age vector identity as a short explanation in III-A, and use
+its measured cancellation result in V-A to explain nonmonotonic behavior.
+The identity is not a novelty claim. Add a compact movement-monitoring contrast
+in V-A or its table: at 0.2-m one-second displacement resolution, held balanced
+accuracy is 99.11% ideal, 97.66% practical and 95.74% degraded. Report class
+exposure and distinguish these accuracies from strict alert-task pass counts.
+Detailed thresholds and episodes belong in the supplement. Use
+`docs/exploratory_service_diagnostics.md` and its versioned snapshot as sources.
+AoII is a supporting metric-ranking diagnostic, not a new scheduling result;
+include at most a short related-work/results observation in the main text.
+
 ## Compact main-paper displays
 
 - Retain the framework overview image, updating caption/context as needed.
@@ -58,6 +70,8 @@ of final pagination. References count toward the ten-page target.
 - EuRoC display: per-flight service outcomes under the primary timing protocol.
 - Keep full screening curves, state/task cross-tabs, sensitivity sweeps,
   training details, UGV01 and MAGNET in supporting material as appropriate.
+- Put full source/age decompositions and AoII ranking tables in supporting
+  material. Avoid another large figure for these exploratory additions.
 
 Build new figures from tracked CSVs, not from values read off older plots.
 Display selection may need tightening after typesetting to meet ten pages.
@@ -76,6 +90,8 @@ Display selection may need tightening after typesetting to meet ten pages.
 | Matched screening and service coverage | Achieved-acceptance and environment holdout studies; strict task screening accepts zero. |
 | Optimization versus greedy and runtimes | `planning.csv`; nine equal feasible optima, not optimization superiority. |
 | Established error-aware comparator | Final task policy tables; established-rule adaptation, not full PBS reproduction. |
+| Source-error cancellation and service dependence | Service-diagnostics decomposition and balanced movement-classification results. |
+| AoII relationship | Retrospective position/zone AoII rankings; no online or general superiority claim. |
 | Distributed edge/cloud and novelty positioning | Writing/literature task; explain relationship rather than promising an untested deployment. |
 | Readability and reproducibility | One primary protocol; separate supporting studies; exact denominators and compact evidence snapshots. |
 
@@ -98,7 +114,9 @@ Display selection may need tightening after typesetting to meet ten pages.
 ```powershell
 python -m scripts.freeze_task_evidence --verify-only
 python -m scripts.freeze_task_comparison --verify-only
+python -m scripts.freeze_service_diagnostics --verify-only
 python -m unittest tests.test_frozen_task_methods tests.test_task_screening_planning -v
+python -m unittest tests.test_service_diagnostics -v
 ```
 
 The snapshot checks need no raw banks. Independent schedule replay needs local
