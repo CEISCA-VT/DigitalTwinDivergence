@@ -13,6 +13,7 @@ manuscript and its figures have not been changed by this packaging step.
 | `evidence/revision_task_snapshot/` | Final task outcomes, recovery, nested screening and original planner witnesses |
 | `evidence/revision_task_comparison_snapshot/` | Final matched scheduling, online controls and state/task cross-tabs |
 | `evidence/revision_service_diagnostics_snapshot/` | Exploratory decomposition, movement decisions and retrospective AoII rankings |
+| `evidence/revision_final_checks_snapshot/` | Warning-margin sensitivities, UGV HTTP trace audit and local forward timing |
 | `docs/` | Interpretation, assumptions and reproduction instructions |
 | `scripts/` | Analysis, audit and packaging entry points |
 | `tests/` | Functional and regression tests |
@@ -58,6 +59,14 @@ Detailed thresholds and episodes belong in the supplement. Use
 AoII is a supporting metric-ranking diagnostic, not a new scheduling result;
 include at most a short related-work/results observation in the main text.
 
+Explain the warning-policy interaction in V-A using the final-check snapshot:
+the primary age-expanded margin gives practical/ideal passes of 5/4, while
+fixed .5m gives 4/4. Report all variants in the supplement, not a selected
+replacement. In IV-C/V-B, distinguish actual HTTP transaction measurements
+from simulated one-way network conditions. Use forward timing only as local
+implementation context; it does not justify relabeling the assumed 100ms
+as measured. Independent human/second-host reproduction remains unperformed.
+
 ## Compact main-paper displays
 
 - Retain the framework overview image, updating caption/context as needed.
@@ -92,6 +101,8 @@ Display selection may need tightening after typesetting to meet ten pages.
 | Established error-aware comparator | Final task policy tables; established-rule adaptation, not full PBS reproduction. |
 | Source-error cancellation and service dependence | Service-diagnostics decomposition and balanced movement-classification results. |
 | AoII relationship | Retrospective position/zone AoII rankings; no online or general superiority claim. |
+| Practical versus ideal reversal | Fixed warning-margin sensitivity; late-versus-unnecessary warning tradeoff. |
+| Measured wireless context | Existing 20-trial HTTP audit, not one-way wireless loss characterization. |
 | Distributed edge/cloud and novelty positioning | Writing/literature task; explain relationship rather than promising an untested deployment. |
 | Readability and reproducibility | One primary protocol; separate supporting studies; exact denominators and compact evidence snapshots. |
 
@@ -115,8 +126,10 @@ Display selection may need tightening after typesetting to meet ten pages.
 python -m scripts.freeze_task_evidence --verify-only
 python -m scripts.freeze_task_comparison --verify-only
 python -m scripts.freeze_service_diagnostics --verify-only
+python -m scripts.freeze_final_revision_checks --verify-only
 python -m unittest tests.test_frozen_task_methods tests.test_task_screening_planning -v
 python -m unittest tests.test_service_diagnostics -v
+python -m unittest tests.test_final_revision_checks -v
 ```
 
 The snapshot checks need no raw banks. Independent schedule replay needs local

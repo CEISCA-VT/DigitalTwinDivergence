@@ -1,0 +1,24 @@
+{
+  "scope": "Checkpoint forward only, batch1, zero standardized inputs; excludes feature construction, sensor IO, filtering, integration and deployment runtime",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "torch": "2.11.0+cu128",
+  "warmup": 50,
+  "repeats": 300,
+  "checkpoint": "results\\doubly_nested_causal_loso_slurm\\outer_building00\\outer_test\\target_building00\\v2\\replicate_01_base42\\fold_01_building00\\v2_slow_additive_yaw.pt",
+  "sha256": "1e90409a96250ca1e01a006647b2d08e3ce85e162cd5ea6837f87313bfabf4ba",
+  "results": [
+    {
+      "threads": 1,
+      "median_ms": 0.88245,
+      "p95_ms": 2.6613950000000006,
+      "max_ms": 5.1587
+    },
+    {
+      "threads": 4,
+      "median_ms": 0.8258,
+      "p95_ms": 2.063660000000001,
+      "max_ms": 5.3492
+    }
+  ]
+}

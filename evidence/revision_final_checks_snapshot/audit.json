@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "raw_trajectories_replayed": 60,
+  "warning_seed_rows": 720,
+  "frozen_buffered_labels_reproduced": 60,
+  "http_trials_recomputed": 20,
+  "successful_http_responses": 2580,
+  "forward_timing": "Checkpoint hash and summary metadata checked; timing samples not saved; not independently reproduced end-to-end",
+  "reproducibility": "Same-host fresh replay, not independent-person or independent-platform reproduction"
+}

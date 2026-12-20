@@ -26,12 +26,18 @@ complete the current experimental package. Check these without raw datasets:
 python -m scripts.freeze_task_evidence --verify-only
 python -m scripts.freeze_task_comparison --verify-only
 python -m scripts.freeze_service_diagnostics --verify-only
+python -m scripts.freeze_final_revision_checks --verify-only
 ```
 
 The [exploratory service diagnostics](docs/exploratory_service_diagnostics.md)
 add source/age error decomposition, a second movement-monitoring decision,
 and a supporting AoII ranking comparison. Their [audited snapshot](evidence/revision_service_diagnostics_snapshot/)
 is separate from the frozen alert-task criteria and scheduling results.
+
+[Final targeted checks](docs/revision_final_checks.md) cover warning-policy
+sensitivity, the existing UGV HTTP transport logs and local inference-forward
+timing. Their [versioned snapshot](evidence/revision_final_checks_snapshot/)
+records what was measured and what remains an assumed deployment condition.
 
 - Manuscript source: `manuscript/main.tex`
 - Bibliography: `manuscript/ref.bib`

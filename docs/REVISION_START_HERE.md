@@ -50,6 +50,8 @@ freezes for the rewrite, not prospective preregistration.
 | Why can older states have smaller error? | [Source/movement decomposition](../evidence/revision_service_diagnostics_snapshot/decomposition_per_recording.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
 | Can the same twin support a second monitoring decision? | [Movement classification](../evidence/revision_service_diagnostics_snapshot/motion_per_recording.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
 | How do age, error and AoII rank delivery choices? | [Retrospective metric choices](../evidence/revision_service_diagnostics_snapshot/retrospective_metric_choices.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
+| Does the age-expanded warning policy change delivery outcomes? | [Margin sensitivity](../evidence/revision_final_checks_snapshot/warning_per_recording.csv) | [Final checks](revision_final_checks.md) |
+| What can existing UGV transport logs and local timing establish? | [HTTP audit](../evidence/revision_final_checks_snapshot/ugv_http_trace_audit.csv) and [forward timing](../evidence/revision_final_checks_snapshot/local_forward_timing.json) | [Final checks](revision_final_checks.md) |
 | Does the framework apply to an aerial platform? | `results/euroc_openvins_evidence` | `docs/euroc_openvins_result_audit.md` |
 | Does screening transfer across environments? | `results/environment_holdout_evidence` | `docs/environment_building_holdout_diagnosis.md` |
 | What changes under shared-link contention? | `results/revision_matched_network_100ms_final` | `docs/revision_stage2_results.md` |
@@ -97,6 +99,16 @@ Verify it with `python -m scripts.freeze_service_diagnostics --verify-only`.
 These are exploratory additions, not new frozen alert criteria. Include the
 movement contrast and decomposition compactly; keep AoII supporting, without
 claiming an AoII-optimal online policy reproduction or superiority.
+
+The [final-check snapshot](../evidence/revision_final_checks_snapshot) isolates
+warning-policy sensitivity, audits 20 measured UGV HTTP trials, and preserves
+a local checkpoint-forward benchmark. Run
+`python -m scripts.freeze_final_revision_checks --verify-only`.
+Fixed margins are sensitivity variants, not replacements selected to improve
+pass counts. HTTP round-trip times are not one-way delay or packet loss.
+The forward benchmark does not measure the deployed sensor-to-release pipeline;
+100ms remains an assumed primary processing allowance. Reproduction is local
+automated replay, not an independent-person or second-host verification.
 
 ## How to interpret the consolidated results
 
