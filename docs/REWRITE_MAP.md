@@ -20,7 +20,7 @@ manuscript and its figures have not been changed by this packaging step.
 | `tests/` | Functional and regression tests |
 | `results/` | Full local generated outputs; mostly not shipped in Git |
 | `public_datasets/` | Local provider data; not shipped in Git |
-| `manuscript/` | Current manuscript, bibliography and figure assets |
+| `figures/manuscript_archive/` | Preserved figure assets from the removed manuscript |
 
 Do not use presentation artifacts in `output/` as numerical sources. Do not
 merge historical state-contract screening labels with final task labels.

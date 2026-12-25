@@ -1,6 +1,6 @@
 # Digital Twin Fidelity for Networked IoT Services
 
-This repository contains the manuscript, analysis code, and saved evidence for
+This repository contains analysis code, saved evidence, and figure assets for
 the study of service-relative digital-twin fidelity at a network receiver.
 The paper evaluates whether receiver-held states satisfy physical-error,
 freshness, and evidence requirements, whether delivery changes restore
@@ -14,8 +14,8 @@ It defines the frozen protocol, maps the experiments to result directories,
 and explains the compact, versioned tables in `evidence/revision_snapshot/`.
 The latest event-based task results and audited schedule witnesses are in
 [`evidence/revision_task_snapshot/`](evidence/revision_task_snapshot/).
-The manuscript and older submission notes have not yet been rewritten to
-incorporate all of this evidence.
+The previous manuscript source has been removed while the revision is being
+written. Its figure assets remain in `figures/manuscript_archive/`.
 
 **Writing the revision:** follow the [section-to-evidence rewrite map](docs/REWRITE_MAP.md).
 The [final matched task comparisons](docs/frozen_task_method_comparison.md)
@@ -39,11 +39,10 @@ sensitivity, the existing UGV HTTP transport logs and local inference-forward
 timing. Their [versioned snapshot](evidence/revision_final_checks_snapshot/)
 records what was measured and what remains an assumed deployment condition.
 
-- Manuscript source: `manuscript/main.tex`
-- Bibliography: `manuscript/ref.bib`
-- Figures used by the manuscript: `manuscript/figures/`
-- Additional reproducibility details: `manuscript/reproducibility_notes.tex`
-- Paper workflow and manuscript-to-code-to-evidence map: `docs/paper_submission.md`
+- Preserved manuscript figure assets: `figures/manuscript_archive/`
+- Editable framework and timing diagrams: `figures/`
+- Processing-allowance sensitivity: `docs/task_processing_sensitivity.md`
+- Earlier submission workflow (historical): `docs/paper_submission.md`
 
 ## Earlier submission evidence and code
 
@@ -63,19 +62,16 @@ in `docs/slurm_doubly_nested_loso.md` and
 
 ## Checks
 
-From the repository root:
+From the repository root, verify the revision evidence:
 
 ```powershell
-python scripts/audit_paper_package.py
-python scripts/audit_manuscript_syntax.py
+python -m scripts.freeze_task_evidence --verify-only
+python -m scripts.freeze_task_comparison --verify-only
 ```
 
-Compile the manuscript from `manuscript/` with the local LaTeX toolchain.
-The package audit checks the manuscript and its figure assets; add
-`--require-evidence` when the local generated results are available and should
-also be checked. The syntax audit checks labels, citations, and figure
-references.
+Manuscript-specific audits are historical and cannot run until a new
+manuscript source is added.
 
 Security/attack experiments, exploratory analyses, and presentation materials
 remain in the repository as separate project work. They are not part of the
-claims in `manuscript/main.tex` unless explicitly cited there.
+claims in a future manuscript unless explicitly cited there.

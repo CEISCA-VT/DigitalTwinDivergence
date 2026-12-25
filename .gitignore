@@ -33,29 +33,6 @@ ugv01_gps_dev/
 **/.download_cache/
 *.zip
 magnet_tfp/
-manuscript/
-!manuscript/
-manuscript/*
-!manuscript/main.tex
-!manuscript/ref.bib
-!manuscript/reproducibility_notes.tex
-!manuscript/reproducibility_notes.pdf
-!manuscript/figures/
-manuscript/figures/*
-!manuscript/figures/framework_receiver_contract_overview.png
-!manuscript/figures/i2nav_local_global_fidelity.png
-!manuscript/figures/i2nav_building00_worked_example.pdf
-!manuscript/figures/i2nav_service_delivery_qualification_grid.pdf
-!manuscript/figures/delivery_planning_summary.png
-!manuscript/figures/contract_component_comparison.pdf
-!manuscript/figures/qualification_risk_sweep.pdf
-!manuscript/figures/qualification_timing_25_50.pdf
-!manuscript/figures/physical_tolerance.png
-!manuscript/figures/satisfaction_requirement.png
-!manuscript/figures/freshness_limit.png
-!manuscript/figures/i2nav_freshness_three_rates.pdf
-!manuscript/figures/ugv01_paired_case_column.png
-!manuscript/figures/magnet_physical_discrepancy_pass_fraction.pdf
 *.tar.gz
 # ============================================================
 # Generated experiment outputs

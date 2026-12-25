@@ -1,8 +1,8 @@
 # Revision workspace: start here
 
 This is the entry point for writing the revised paper from the audited
-evidence. `manuscript/main.tex` is the working manuscript, not a complete
-description of the newly consolidated revision evidence yet.
+evidence. The earlier `manuscript/` source directory has been removed for the
+rewrite. Its figures are preserved in `figures/manuscript_archive/`.
 
 For a section-by-section writing map and reviewer-response checklist, open
 [REWRITE_MAP.md](REWRITE_MAP.md). For the three final matched comparisons,

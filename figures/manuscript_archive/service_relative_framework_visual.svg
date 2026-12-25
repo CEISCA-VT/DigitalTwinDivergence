@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>Service-relative digital-twin fidelity framework</title>
+<defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17313d}
+.h{font-size:30px;font-weight:700}.phase{font-size:17px;font-weight:700;fill:#32667a}
+.name{font-size:21px;font-weight:700}.sub{font-size:16px;fill:#526672}
+.card{fill:#fff;stroke:#9bb0bb;stroke-width:2;rx:8}
+.live{fill:#eaf5f7;stroke:#247990;stroke-width:2.5;rx:8}
+.offline{fill:#fff6e7;stroke:#a77530;stroke-width:2.5;rx:8}
+.eval{fill:#edf6ef;stroke:#43825b;stroke-width:2.5;rx:8}
+.icon{fill:none;stroke:#244350;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.flow{fill:none;stroke:#247990;stroke-width:3;marker-end:url(#a)}
+.evidence{fill:none;stroke:#a77530;stroke-width:2.5;stroke-dasharray:9 6;marker-end:url(#b)}
+.result{fill:none;stroke:#43825b;stroke-width:3;marker-end:url(#c)}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#247990"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#a77530"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#43825b"/></marker>
+<symbol id="robot" viewBox="0 0 70 70"><g class="icon"><rect x="11" y="23" width="48" height="29" rx="5"/><path d="M21 23V13h28v10M16 52l-5 9m43-9 5 9M35 13V5"/><circle cx="26" cy="37" r="2"/><circle cx="44" cy="37" r="2"/><path d="M29 46h12"/></g></symbol>
+<symbol id="chip" viewBox="0 0 70 70"><g class="icon"><rect x="17" y="17" width="36" height="36" rx="3"/><rect x="27" y="27" width="16" height="16"/><path d="M24 9v8m22-8v8M24 53v8m22-8v8M9 24h8m-8 22h8m36-22h8m-8 22h8"/></g></symbol>
+<symbol id="clock" viewBox="0 0 70 70"><g class="icon"><circle cx="35" cy="35" r="26"/><path d="M35 17v19l13 9"/></g></symbol>
+<symbol id="wifi" viewBox="0 0 70 70"><g class="icon"><path d="M5 27q30-27 60 0M15 39q20-18 40 0M25 51q10-9 20 0"/><circle cx="35" cy="60" r="2"/></g></symbol>
+<symbol id="receiver" viewBox="0 0 70 70"><g class="icon"><rect x="9" y="12" width="52" height="43" rx="4"/><path d="M17 47h36M35 55v10m-12 0h24M20 29h30m-30 9h21"/></g></symbol>
+<symbol id="reference" viewBox="0 0 70 70"><g class="icon"><circle cx="35" cy="35" r="23"/><path d="M35 5v11m0 38v11M5 35h11m38 0h11M24 35l8 8 16-18"/></g></symbol>
+<symbol id="contract" viewBox="0 0 70 70"><g class="icon"><path d="M17 9h29l9 9v44H17zM46 9v9h9M26 30h20M26 40h20M26 50h14"/></g></symbol>
+<symbol id="check" viewBox="0 0 70 70"><g class="icon"><circle cx="35" cy="35" r="25"/><path d="m21 36 10 10 20-23"/></g></symbol>
+<symbol id="compare" viewBox="0 0 70 70"><g class="icon"><path d="M9 18h52M9 35h52M9 52h52"/><circle cx="22" cy="18" r="5" fill="#fff"/><circle cx="45" cy="35" r="5" fill="#fff"/><circle cx="30" cy="52" r="5" fill="#fff"/></g></symbol>
+<symbol id="screen" viewBox="0 0 70 70"><path d="M11 11h48L43 34v27l-16-9V34z" class="icon"/></symbol>
+<symbol id="plan" viewBox="0 0 70 70"><g class="icon"><path d="M10 56h51M17 56V32h11v24M30 56V18h11v38M43 56V39h11v17M15 22l12-10 12 7 17-10"/></g></symbol>
+</defs>
+<rect width="1600" height="900" fill="#fff"/>
+<text x="55" y="54" class="h">Service-relative digital-twin fidelity</text>
+<rect x="55" y="84" width="1490" height="199" rx="9" fill="#f5f9fa" stroke="#d1e0e5" stroke-width="2"/>
+<text x="78" y="115" class="phase">1  PRODUCE AND DELIVER</text>
+<g transform="translate(80 137)"><rect width="249" height="115" class="card"/><use href="#robot" x="18" y="23" width="68" height="68"/><text x="101" y="52" class="name">Physical asset</text><text x="101" y="78" class="sub">sensors</text></g>
+<g transform="translate(378 137)"><rect width="257" height="115" class="live"/><use href="#chip" x="17" y="23" width="68" height="68"/><text x="100" y="52" class="name">Source twin</text><text x="100" y="78" class="sub">state estimates</text></g>
+<g transform="translate(684 137)"><rect width="245" height="115" class="live"/><use href="#clock" x="15" y="23" width="68" height="68"/><text x="97" y="52" class="name">Availability</text><text x="97" y="78" class="sub">ready to send</text></g>
+<g transform="translate(978 137)"><rect width="238" height="115" class="live"/><use href="#wifi" x="14" y="23" width="68" height="68"/><text x="96" y="52" class="name">Delivery</text><text x="96" y="78" class="sub">arrival history</text></g>
+<g transform="translate(1265 137)"><rect width="251" height="115" class="live"/><use href="#receiver" x="14" y="23" width="68" height="68"/><text x="95" y="52" class="name">Receiver</text><text x="95" y="78" class="sub">latest arrived state</text></g>
+<path d="M329 194h49M635 194h49M929 194h49M1216 194h49" class="flow"/>
+
+<rect x="55" y="319" width="1490" height="293" rx="9" fill="#f7faf7" stroke="#d6e2d8" stroke-width="2"/>
+<text x="78" y="350" class="phase">2  CHECK THE SERVICE</text>
+<g transform="translate(80 397)"><rect width="260" height="127" class="offline"/><use href="#reference" x="14" y="28" width="67" height="67"/><text x="96" y="52" class="name">Physical reference</text><text x="96" y="79" class="sub">evaluation only</text></g>
+<g transform="translate(386 397)"><rect width="272" height="127" class="card"/><use href="#contract" x="14" y="28" width="67" height="67"/><text x="96" y="52" class="name">Service contract</text><text x="96" y="79" class="sub">task + evidence</text></g>
+<g transform="translate(744 388)"><rect width="350" height="145" class="eval"/><use href="#check" x="16" y="38" width="70" height="70"/><text x="103" y="55" class="name">Receiver-side check</text><text x="103" y="85" class="sub">error + age + evidence</text><text x="103" y="110" class="sub">task decisions</text></g>
+<g transform="translate(1170 388)"><rect width="346" height="145" class="eval"/><text x="21" y="49" class="name">Service outcome</text><circle cx="28" cy="76" r="6" fill="#43825b"/><text x="44" y="82" class="sub">qualified</text><circle cx="180" cy="76" r="6" fill="#b54a45"/><text x="196" y="82" class="sub">unqualified</text><circle cx="28" cy="110" r="6" fill="#a77530"/><text x="44" y="116" class="sub">unobservable</text></g>
+<path d="M1390 252v105H980v31" class="flow"/>
+<path d="M340 460h45v-70h325v69h34" class="evidence"/>
+<path d="M658 460h86" class="flow"/>
+<path d="M1094 460h76" class="result"/>
+<text x="80" y="577" class="sub">The physical reference does not enter the live twin or receiver.</text>
+
+<rect x="55" y="647" width="1490" height="191" rx="9" fill="#fcfaf6" stroke="#e3d7c0" stroke-width="2"/>
+<text x="78" y="678" class="phase">3  USE THE EVALUATION</text>
+<g transform="translate(80 710)"><rect width="438" height="105" class="offline"/><use href="#compare" x="15" y="19" width="66" height="66"/><text x="99" y="46" class="name">Delivery diagnosis</text><text x="99" y="74" class="sub">fixed source, changed arrivals</text></g>
+<g transform="translate(580 710)"><rect width="438" height="105" class="offline"/><use href="#screen" x="15" y="19" width="66" height="66"/><text x="99" y="46" class="name">Historical screening</text><text x="99" y="74" class="sub">prior recordings, new setting</text></g>
+<g transform="translate(1080 710)"><rect width="438" height="105" class="offline"/><use href="#plan" x="15" y="19" width="66" height="66"/><text x="99" y="46" class="name">Offline planning</text><text x="99" y="74" class="sub">qualifying schedule + cost</text></g>
+<path d="M1345 533v93H300v84M1345 626H799v84M1345 626h-46v84" class="evidence"/>
+<text x="73" y="873" class="sub">Solid blue: operational state path. Green: evaluated outcome. Dashed amber: offline evidence and its uses.</text>
+</svg>
