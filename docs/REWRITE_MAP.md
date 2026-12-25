@@ -117,6 +117,12 @@ Display selection may need tightening after typesetting to meet ten pages.
 
 ## Facts to keep consistent
 
+- The exploratory service-aware online pilot is a no-go: all development
+  selections fall back to periodic. Keep it outside the main contribution;
+  do not claim it demonstrates an online policy advantage. Protocol and
+  tables: `evidence/service_aware_pilot_snapshot/`, interpretation:
+  `docs/service_aware_pilot.md`.
+
 - Primary buffered task passes: ideal 4/10, practical 5/10, degraded 1/10.
 - Buffered planning: six feasible recordings, median 44.0% savings versus best
   qualifying fixed rates. Task greedy matches every optimized cost.

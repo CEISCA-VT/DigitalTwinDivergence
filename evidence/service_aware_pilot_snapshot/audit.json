@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "seed_rows": 7380,
+  "recording_rows": 2460,
+  "development_selections": 40,
+  "periodic_controls_reproduced": 40,
+  "exact_matched_send_counts": true,
+  "output_hashes_verified": true,
+  "raw_input_hashes_verified": true,
+  "summaries_and_comparisons_recomputed": true,
+  "scope": "Automated local consistency audit; source training not rerun"
+}

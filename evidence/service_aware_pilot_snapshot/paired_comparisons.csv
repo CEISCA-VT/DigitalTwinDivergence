@@ -1,0 +1,9 @@
+budget,delay_ms,baseline,benefit_pp,ci_low_pp,ci_high_pp,unnecessary_rate_change,new_unnecessary_recordings,lost_passes,passes_go,strong
+2,50,periodic,0.0,0.0,0.0,0.0,0,0,False,False
+2,50,error,0.0,0.0,0.0,0.0,0,0,False,False
+2,200,periodic,0.0,0.0,0.0,0.0,0,0,False,False
+2,200,error,0.0,0.0,0.0,0.0,0,0,False,False
+5,50,periodic,0.0,0.0,0.0,0.0,0,0,False,False
+5,50,error,0.0,0.0,0.0,0.0,0,0,False,False
+5,200,periodic,0.0,0.0,0.0,0.0,0,0,False,False
+5,200,error,0.0,0.0,0.0,0.0,0,0,False,False

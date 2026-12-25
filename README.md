@@ -42,6 +42,8 @@ records what was measured and what remains an assumed deployment condition.
 - Preserved manuscript figure assets: `figures/manuscript_archive/`
 - Editable framework and timing diagrams: `figures/`
 - Processing-allowance sensitivity: `docs/task_processing_sensitivity.md`
+- Exploratory online policy pilot (no-go): `docs/service_aware_pilot.md` and
+  `evidence/service_aware_pilot_snapshot/`
 - Earlier submission workflow (historical): `docs/paper_submission.md`
 
 ## Earlier submission evidence and code

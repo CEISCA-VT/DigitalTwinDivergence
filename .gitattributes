@@ -8,6 +8,15 @@
 /evidence/revision_service_diagnostics_snapshot/** -text whitespace=cr-at-eol
 /evidence/revision_final_checks_snapshot/** -text whitespace=cr-at-eol
 /evidence/revision_support_snapshot/** -text whitespace=cr-at-eol
+/evidence/service_aware_pilot_snapshot/** -text whitespace=cr-at-eol
+/configs/service_aware_pilot.json text eol=lf
+/configs/revision_task_acceptance.json text eol=lf
+/scripts/service_aware_pilot.py text eol=lf
+/scripts/audit_service_aware_pilot.py text eol=lf
+/scripts/freeze_service_aware_pilot.py text eol=lf
+/scripts/compare_frozen_task_methods.py text eol=lf
+/scripts/revision_alert_decisions.py text eol=lf
+/DigitalTwin/analysis/revision_application_timing.py text eol=lf
 /scripts/revision_final_checks.py text eol=lf
 /scripts/freeze_final_revision_checks.py text eol=lf
 /scripts/benchmark_i2nav_forward.py text eol=lf

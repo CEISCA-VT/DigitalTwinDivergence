@@ -1,0 +1,40 @@
+{
+  "schema": "service_aware_pilot_v1",
+  "scope": "Exploratory policy study, separate from manuscript",
+  "task_config": "configs/revision_task_acceptance.json",
+  "budgets_per_second": [
+    2,
+    5
+  ],
+  "processing_ms": 100,
+  "development_network_delay_ms": 50,
+  "test_network_delays_ms": [
+    50,
+    200
+  ],
+  "lookahead_s": [
+    0.3,
+    0.6,
+    0.9
+  ],
+  "error_threshold_m": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "heartbeat_s": [
+    0.5,
+    0.7,
+    1.0
+  ],
+  "receiver": "hold with frozen age-expanded buffered warnings",
+  "budget": "Exactly K attempted sends per full one-second source frame after 30s; force when remaining slots equal unused quota. Final partial frame uses common periodic slots. Common 10Hz prefix excluded from cost.",
+  "service_rule": "Any disagreement across declared boundaries between constant-velocity latest-source prediction plus 0.5m margin and simulated held receiver plus 0.5m+3*age, at 100ms lookahead steps from source release through horizon, restricted to times at or after a new packet could arrive. Existing own sent packets are included in simulated receiver history.",
+  "runtime_inputs": "Released source states, corrected speed and heading, own sends, declared boundaries, fixed known delay, configured session duration. No physical reference, actual receiver feedback or future source samples.",
+  "development_selection": "Nine outer-excluded recordings, seeds averaged within recording. Reject candidates increasing any development recording's unnecessary-warning rate above periodic by more than 1e-12. Among eligible candidates minimize mean late+absent fraction, then mean unnecessary rate, then candidate order. If none eligible, use periodic fallback and report failure.",
+  "benefit_threshold_pp": 5.0,
+  "go_rule": "Primary 2Hz: at least 5pp mean recording-level reduction in late+absent fraction versus each baseline at both delays; no increase in mean unnecessary-warning rate; no new unnecessary-warning violations where periodic has none; no lost strict passes. Strong claim additionally requires positive lower paired recording-bootstrap interval for each benefit.",
+  "bootstrap_repeats": 10000,
+  "bootstrap_seed": 20260708,
+  "stop_rule": "One declared candidate grid and one outer-held-out pass; report all outcomes, no retuning from outer labels."
+}

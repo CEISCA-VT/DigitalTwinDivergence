@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "verdict": "NO-GO: all adaptive selections use periodic fallback",
+  "source": "results\\service_aware_pilot_final",
+  "scope": "Exploratory fixed-delay policy pilot, not manuscript result",
+  "outputs": {
+    "protocol.json": "5d4f43f01c62836454275bb9935867e5faeacecae754a19c84993707eceecc6f",
+    "manifest.json": "48102728d672b9a4a834fbc16cbc9476791645013f22e215cec5bfd481135148",
+    "audit.json": "b2623830ae513b13616ef8fc45943e74163d6351ea18b7f0ab93cd2fdd648471",
+    "selection.csv": "68f6d19ccc97f81cfc82b200ad5115e58b237b3b8341cebeff044783f10dc02d",
+    "per_seed.csv": "5fe671c6a52b91226f3a7de1b201ac5acb46a292136dc7e7777c1a4bfa7d8233",
+    "per_recording.csv": "c0a65bada71316c5de17ebdc79c0e54f42db085d01f722ca4024ec7f068b7f02",
+    "summary.csv": "f8b3d89e277427df1102df3224dbadfb0ea0e19525cf62a247ed1c7019c598a5",
+    "paired_comparisons.csv": "35043ede96def610750e43d2f24a78a14dee15742716f0062a18fe10d65ab0e6",
+    "development_diagnosis.csv": "4c46df16470641c04fff5d55f6a6b1d976f0e11589a3bebdf7414042d9379388"
+  },
+  "dependencies": {
+    "configs/service_aware_pilot.json": "46de9d522c7280b93a39e0a3201f134fb488fe1fc893cb79e1d8e09861a29346",
+    "configs/revision_task_acceptance.json": "dd920fa23f8c3873526e27530964330377495aaaf4874d52742104a9139dfaa6",
+    "scripts/service_aware_pilot.py": "573851e57faebbbd5b6a1cf1c039f974a522acdc421810e1d649642907ff38ff",
+    "scripts/audit_service_aware_pilot.py": "db63270f2b80f9c98ccb8b48a0e65effc55245c04dd2de8352088b91f852e613",
+    "scripts/freeze_service_aware_pilot.py": "d80d63982b38497cf9d3996ed25b7a130cd2f1387d0dcb97dc44d303256b35c1",
+    "scripts/compare_frozen_task_methods.py": "67c73f754167cab7e9c2b59f04aef9c033f8193faaaae0129d9e3c61ff762fa4",
+    "scripts/revision_alert_decisions.py": "4055973c111e79f597e97177db6c3dd87a8acf960709c76a08eef7bd40484c22",
+    "DigitalTwin/analysis/revision_application_timing.py": "11a14ff7eec8a170b2ed3a9da3ba24ff7265fe0ac10337d588bdba16600592b6"
+  },
+  "verification": "Saved-table reconstruction and hashes; raw source hashes checked during freeze, not compact verification"
+}

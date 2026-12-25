@@ -113,6 +113,15 @@ automated replay, not an independent-person or second-host verification.
 
 ## How to interpret the consolidated results
 
+The separate [online service-aware pilot](service_aware_pilot.md) is complete
+and audited. Its [compact snapshot](../evidence/service_aware_pilot_snapshot/)
+preserves the protocol, development candidates, selections and held-out
+outcomes. All adaptive selections fell back to periodic transmission because
+no candidate met the development unnecessary-warning guardrail. This is a
+**no-go for adding an online policy advantage to the paper**, not evidence
+that all service-aware scheduling is ineffective. Verify it without raw banks
+using `python -m scripts.freeze_service_aware_pilot --verify-only`.
+
 Paired intervals resample physical recordings, not seeds, queries, or virtual
 boundaries. There are ten i2Nav recordings. Seeds are aggregated within
 recording, conditions remain paired, and intervals are descriptive percentile
