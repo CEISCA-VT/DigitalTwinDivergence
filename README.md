@@ -18,6 +18,9 @@ The previous manuscript source has been removed while the revision is being
 written. Its figure assets remain in `figures/manuscript_archive/`.
 
 **Writing the revision:** follow the [section-to-evidence rewrite map](docs/REWRITE_MAP.md).
+The [supplement netem task snapshot](evidence/supplement_netem_task_snapshot/)
+adds audited supported-window measured-arrival replays and a diagnosis of
+nonmonotonic warnings; it does not change the main-paper full-recording results.
 The [final matched task comparisons](docs/frozen_task_method_comparison.md)
 and their [versioned tables and schedules](evidence/revision_task_comparison_snapshot/)
 complete the current experimental package. Check these without raw datasets:

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_trajectories_matched_to_frozen_hashes": 30,
+  "independent_measured_replays": 603,
+  "source_rows_reproduced": 180,
+  "complete_windows": 67,
+  "paired_bootstrap": "10000 recording-level resamples, seed 20261226; within-recording windows/captures aggregated first",
+  "manifest_sha256": "252292c86fe0ce38404b8d431eb61d69057fdd06776ddee4ad58f49b7fb30837",
+  "audit_code_sha256": "db786287ffbbed62d6317b280237076a893d1231739540fe47c87f17c5c285b8",
+  "outputs": {
+    "netem_recording_summaries.csv": "ccd65bdfade2667c4465da378464675acda61863f1f31e002fdbf4024d809ff3",
+    "netem_paired_recording_differences.csv": "aedc2175ca2cf7a03faae439de26e8a41e04064adcd099f42f0e633d707bb0cd",
+    "netem_window_status.csv": "39c5b3882ab871036a0668953bb0f85cc8c41ba78b40d119f6f889d3d06237c7"
+  }
+}

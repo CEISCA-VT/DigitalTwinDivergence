@@ -9,6 +9,11 @@
 /evidence/revision_final_checks_snapshot/** -text whitespace=cr-at-eol
 /evidence/revision_support_snapshot/** -text whitespace=cr-at-eol
 /evidence/service_aware_pilot_snapshot/** -text whitespace=cr-at-eol
+/evidence/supplement_netem_task_snapshot/** -text whitespace=cr-at-eol
+/scripts/supplement_netem_task_diagnosis.py text eol=lf
+/scripts/audit_supplement_netem_task.py text eol=lf
+/scripts/freeze_supplement_netem_task.py text eol=lf
+/tests/test_supplement_netem_task.py text eol=lf
 /configs/service_aware_pilot.json text eol=lf
 /configs/revision_task_acceptance.json text eol=lf
 /scripts/service_aware_pilot.py text eol=lf

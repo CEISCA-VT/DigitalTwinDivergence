@@ -13,6 +13,7 @@ manuscript and its figures have not been changed by this packaging step.
 | `evidence/revision_task_snapshot/` | Final task outcomes, recovery, nested screening and original planner witnesses |
 | `evidence/revision_task_comparison_snapshot/` | Final matched scheduling, online controls and state/task cross-tabs |
 | `evidence/revision_service_diagnostics_snapshot/` | Exploratory decomposition, movement decisions and retrospective AoII rankings |
+| `evidence/supplement_netem_task_snapshot/` | Captured-arrival supported-window task replay and `building00`/`parking00` warning-factor diagnosis |
 | `evidence/revision_final_checks_snapshot/` | Warning-margin sensitivities, UGV HTTP trace audit and local forward timing |
 | `evidence/revision_support_snapshot/` | Exploratory state screening with GNSS and motion controls, not alert screening |
 | `docs/` | Interpretation, assumptions and reproduction instructions |
@@ -90,6 +91,21 @@ supplement. See [support audit](environment_support.md).
   training details, UGV01 and MAGNET in supporting material as appropriate.
 - Put full source/age decompositions and AoII ranking tables in supporting
   material. Avoid another large figure for these exploratory additions.
+
+## Supplement placement for measured arrivals and warning diagnosis
+
+Under **Delivery and Network Experiments**, report the supported-window
+protocol and the three buffered rows from
+`evidence/supplement_netem_task_snapshot/netem_paired_recording_differences.csv`.
+The captures last 180 s and include sender pacing; this is neither a
+continuous full-recording task replay nor a wireless field measurement.
+Under **Work-Area Alert Task** or its sensitivity discussion, include the
+compact factorial comparison in `factorial_summary.csv`. The optional
+`changed_entry_examples.png` illustrates the first changed event per recording;
+`changed_event_details.csv` holds all changed events. The operational diagonal
+reproduces the frozen full-recording task counts. Do not substitute the
+supported-window pass fractions for the main paper's 1/5/4 recording counts.
+See [the full audit and interpretation](supplement_netem_task_diagnosis.md).
 
 Build new figures from tracked CSVs, not from values read off older plots.
 Display selection may need tightening after typesetting to meet ten pages.

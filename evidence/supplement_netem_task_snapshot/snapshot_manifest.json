@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "source": "results\\supplement_netem_task_diagnosis_v2",
+  "scope": "Supported 180-s windows with 30-s initialization; not continuous full-recording captures",
+  "files": {
+    "manifest.json": "252292c86fe0ce38404b8d431eb61d69057fdd06776ddee4ad58f49b7fb30837",
+    "audit.json": "c3a1786d7ca3a9fb205951de49474575bfb7c6e8a0a26041314d5cae99c33446",
+    "capture_audit.csv": "497a8a7d642eb43083dc859b494dca19f791043ce919f9eda80a3bbde2f231c0",
+    "window_exposure.csv": "41efe3da002baadfce7d126dbeab7b27122c6f8fb9c07f3c11b89356008ba444",
+    "netem_summary.csv": "7608d9ce89ae84221ffa1587c813dc5430c6e0e2c0573ce63182915c2a0d2697",
+    "netem_window_status.csv": "39c5b3882ab871036a0668953bb0f85cc8c41ba78b40d119f6f889d3d06237c7",
+    "netem_recording_summaries.csv": "ccd65bdfade2667c4465da378464675acda61863f1f31e002fdbf4024d809ff3",
+    "netem_paired_recording_differences.csv": "aedc2175ca2cf7a03faae439de26e8a41e04064adcd099f42f0e633d707bb0cd",
+    "factorial_summary.csv": "2ef5587aeac646715a52e92cd6a6f8afb78ce2f9fa6b822aaae49a991e5ed3de",
+    "changed_events.csv": "a06bda6296f36235dead03bbfa14da40cab598b0bfa4c37e6a86dfecb0b73d87",
+    "changed_event_details.csv": "198507b7ad2ed3459f606273080edc664103310a5e1556c4e5a7e2604bdb7724",
+    "changed_entry_examples.png": "f799f15a108e6bbd899c5d4158823f079a977cc4d8c5fb3f59c707063e557fc2"
+  },
+  "dependencies": {
+    "scripts/supplement_netem_task_diagnosis.py": "995f544c06bbd865edfd88e3c1a8f1f5174efda4fe0f0931cf84bb1adad00e1a",
+    "scripts/audit_supplement_netem_task.py": "db786287ffbbed62d6317b280237076a893d1231739540fe47c87f17c5c285b8",
+    "scripts/freeze_supplement_netem_task.py": "bdeec81403dc6ed95c0bd0e988b032a6b33bd0347b1e83a0b928536c38a552ed",
+    "tests/test_supplement_netem_task.py": "aee0aadd57485624863e6a8a986b8fb6eab56b60553c2e7801cdcd45d32c03d3",
+    "scripts/compare_frozen_task_methods.py": "67c73f754167cab7e9c2b59f04aef9c033f8193faaaae0129d9e3c61ff762fa4",
+    "scripts/revision_alert_decisions.py": "4055973c111e79f597e97177db6c3dd87a8acf960709c76a08eef7bd40484c22",
+    "DigitalTwin/analysis/revision_application_timing.py": "11a14ff7eec8a170b2ed3a9da3ba24ff7265fe0ac10337d588bdba16600592b6",
+    "configs/revision_task_acceptance.json": "dd920fa23f8c3873526e27530964330377495aaaf4874d52742104a9139dfaa6"
+  }
+}

@@ -56,6 +56,7 @@ freezes for the rewrite, not prospective preregistration.
 | Does screening transfer across environments? | `results/environment_holdout_evidence` | `docs/environment_building_holdout_diagnosis.md` |
 | Can GNSS quality flag unsupported state recommendations? | [Summary](../evidence/revision_support_snapshot/summary.csv), [per recording](../evidence/revision_support_snapshot/per_recording.csv), [motion controls](../evidence/revision_support_snapshot/motion.csv) | [Exploratory support audit](environment_support.md) |
 | What changes under shared-link contention? | `results/revision_matched_network_100ms_final` | `docs/revision_stage2_results.md` |
+| What happens to the frozen alert task under captured packet arrivals? | [Supported-window snapshot](../evidence/supplement_netem_task_snapshot) | [Netem task and nonmonotonicity audit](supplement_netem_task_diagnosis.md) |
 | How do planning and online policies compare? | `results/revision_matched_planner_policies_v2` | `docs/revision_stage2_results.md` |
 | What do alternative acceptance thresholds show? | `results/revision_alert_thresholds` | `docs/alert_threshold_justification.md` |
 
@@ -66,6 +67,14 @@ Full raw datasets, model checkpoints, and most `results/` artifacts are not
 shipped in Git. This snapshot is analysis evidence, not an end-to-end archive.
 The environment-held-out task directories still require the preserved Falcon
 bank for independent retraining/replay auditing.
+
+The [supplement netem task snapshot](../evidence/supplement_netem_task_snapshot)
+contains nine 180-s capture audits, supported-window task summaries, paired
+recording-level differences, and a full-recording factorial explanation of
+`building00` and `parking00`. Verify it with
+`python -m scripts.freeze_supplement_netem_task --verify-only`. The 67 windows
+and nine captures are repeated observations within ten recordings, not new
+independent trials or continuous full-recording network traces.
 
 The separate [task snapshot](../evidence/revision_task_snapshot) contains the
 latest checked tables, per-fold predictions, nine planner action files, and
