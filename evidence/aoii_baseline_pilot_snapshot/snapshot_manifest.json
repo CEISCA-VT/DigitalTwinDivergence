@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "verdict": "NO-GO for task improvement",
+  "source": "results\\aoii_baseline_pilot_final",
+  "scope": "Exploratory source-semantic AoII adaptation; not published-policy reproduction",
+  "files": {
+    "protocol.json": "feeb27ebb1c3c6a538dc5521876b7715ef9993822ef0510fc51794c60531ff3b",
+    "manifest.json": "1753f95d2d4dbeb7d65c95a1d02b6edfdbaa40f81e90348bd7f81311c83adac0",
+    "audit.json": "852eb0fa6cffad5e23412d8a447f870fb5283ff30ac6c044868318e82a187648",
+    "selection.csv": "d3d4f9ed5bae608fb992f926610eef9811d8819cf1a331563b3269b067b8b2b8",
+    "per_seed.csv": "a09c03f5b4d7decef66c8a873e948d02994cbf2671bdd81178eea45778a0d608",
+    "per_recording.csv": "f2ba0b3a5e335ce9aa3592a113acd1167744d2b8959f57cc4a92f87500c33951",
+    "summary.csv": "fec6bbb40fe85d7dbe7bfc4e89257556b86a408447f80cd5318c418d7bbd10e4",
+    "paired_comparisons.csv": "0dbf7346a29497cdda142719a259befdd5c3fc87e59134d1c3efe9133b45d365"
+  },
+  "dependencies": {
+    "configs/aoii_baseline_pilot.json": "d01ae8991559d807a95a3ff1436d9d9e21aaeaaa9c503c58137e08a2916dda54",
+    "configs/revision_task_acceptance.json": "dd920fa23f8c3873526e27530964330377495aaaf4874d52742104a9139dfaa6",
+    "scripts/aoii_baseline_pilot.py": "dd92f5ea5338ddcc512c3216e9835f925f78e1e9040a3138560dfe5b9a02bb3c",
+    "scripts/audit_aoii_baseline_pilot.py": "715dd758937f43dc98fc81f456cfa2f02dd6f7166f7ab48fee1cdba4e46c0ad6",
+    "scripts/freeze_aoii_baseline_pilot.py": "876c089d16872a97021c53e8edbab2331a7bc085c679db40ae2d76d2ce64844d",
+    "scripts/service_aware_pilot.py": "573851e57faebbbd5b6a1cf1c039f974a522acdc421810e1d649642907ff38ff",
+    "scripts/compare_frozen_task_methods.py": "67c73f754167cab7e9c2b59f04aef9c033f8193faaaae0129d9e3c61ff762fa4",
+    "scripts/supplement_netem_task_diagnosis.py": "995f544c06bbd865edfd88e3c1a8f1f5174efda4fe0f0931cf84bb1adad00e1a",
+    "scripts/revision_alert_decisions.py": "4055973c111e79f597e97177db6c3dd87a8acf960709c76a08eef7bd40484c22",
+    "DigitalTwin/analysis/revision_application_timing.py": "11a14ff7eec8a170b2ed3a9da3ba24ff7265fe0ac10337d588bdba16600592b6",
+    "tests/test_aoii_baseline_pilot.py": "57f97ed66f72220db5860376dd74e718a1686572de7c27e4886b807d22a9de29"
+  },
+  "verification": "Full 360-replay audit at freeze; compact tables and hashes at verification"
+}

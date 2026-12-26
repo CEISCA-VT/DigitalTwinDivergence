@@ -50,6 +50,7 @@ freezes for the rewrite, not prospective preregistration.
 | Why can older states have smaller error? | [Source/movement decomposition](../evidence/revision_service_diagnostics_snapshot/decomposition_per_recording.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
 | Can the same twin support a second monitoring decision? | [Movement classification](../evidence/revision_service_diagnostics_snapshot/motion_per_recording.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
 | How do age, error and AoII rank delivery choices? | [Retrospective metric choices](../evidence/revision_service_diagnostics_snapshot/retrospective_metric_choices.csv) | [Exploratory diagnostics](exploratory_service_diagnostics.md) |
+| Does an adapted AoII threshold rule improve the frozen warning task at matched attempts? | [AoII pilot snapshot](../evidence/aoii_baseline_pilot_snapshot) | [Pilot protocol, results and no-go audit](aoii_baseline_pilot.md) |
 | Does the age-expanded warning policy change delivery outcomes? | [Margin sensitivity](../evidence/revision_final_checks_snapshot/warning_per_recording.csv) | [Final checks](revision_final_checks.md) |
 | What can existing UGV transport logs and local timing establish? | [HTTP audit](../evidence/revision_final_checks_snapshot/ugv_http_trace_audit.csv) and [forward timing](../evidence/revision_final_checks_snapshot/local_forward_timing.json) | [Final checks](revision_final_checks.md) |
 | Does the framework apply to an aerial platform? | `results/euroc_openvins_evidence` | `docs/euroc_openvins_result_audit.md` |
@@ -75,6 +76,15 @@ recording-level differences, and a full-recording factorial explanation of
 `python -m scripts.freeze_supplement_netem_task --verify-only`. The 67 windows
 and nine captures are repeated observations within ten recordings, not new
 independent trials or continuous full-recording network traces.
+
+The separate [source-semantic AoII pilot snapshot](../evidence/aoii_baseline_pilot_snapshot)
+preserves the predeclared protocol, outer-fold selections, matched-attempt
+outcomes, and a 360-replay audit. Verify the compact tables and hashes with
+`python -m scripts.freeze_aoii_baseline_pilot --verify-only`. Its task-improvement
+verdict is **no-go**: no AoII development selection meets the warning guardrail
+and none of the ten recordings strictly passes under the tested AoII policies.
+This is an adapted threshold rule, not a reproduction or refutation of a
+published AoII-optimal policy. See [the pilot report](aoii_baseline_pilot.md).
 
 The separate [task snapshot](../evidence/revision_task_snapshot) contains the
 latest checked tables, per-fold predictions, nine planner action files, and

@@ -14,6 +14,7 @@ manuscript and its figures have not been changed by this packaging step.
 | `evidence/revision_task_comparison_snapshot/` | Final matched scheduling, online controls and state/task cross-tabs |
 | `evidence/revision_service_diagnostics_snapshot/` | Exploratory decomposition, movement decisions and retrospective AoII rankings |
 | `evidence/supplement_netem_task_snapshot/` | Captured-arrival supported-window task replay and `building00`/`parking00` warning-factor diagnosis |
+| `evidence/aoii_baseline_pilot_snapshot/` | Exploratory matched-attempt source-semantic AoII pilot; audited no-go, not a published-policy reproduction |
 | `evidence/revision_final_checks_snapshot/` | Warning-margin sensitivities, UGV HTTP trace audit and local forward timing |
 | `evidence/revision_support_snapshot/` | Exploratory state screening with GNSS and motion controls, not alert screening |
 | `docs/` | Interpretation, assumptions and reproduction instructions |
@@ -107,6 +108,21 @@ reproduces the frozen full-recording task counts. Do not substitute the
 supported-window pass fractions for the main paper's 1/5/4 recording counts.
 See [the full audit and interpretation](supplement_netem_task_diagnosis.md).
 
+## Supplement placement for the AoII pilot
+
+Under **Delivery and Network Experiments**, add a short exploratory-baseline
+subsection only if the supplement has room. State the threshold/idle rule's
+published source, then distinguish the source-estimated boundary bits, immediate
+ACK assumption, FIFO channel, and causal exact-attempt quota wrapper from that
+source model. Show the 2-Hz and 5-Hz recording-level comparisons from
+`evidence/aoii_baseline_pilot_snapshot/summary.csv` and the paired intervals in
+`paired_comparisons.csv`. Report both entry failures and unnecessary warnings,
+the zero AoII strict passes, and the failed development guardrail. The quota
+wrapper forces about 98--99% of sends, so this is not a strong test of native
+AoII scheduling or an AoII-optimal benchmark. Do not replace main-paper policy
+comparisons or primary delivery results with these simulated-link values.
+The [pilot report](aoii_baseline_pilot.md) provides the methods and boundaries.
+
 Build new figures from tracked CSVs, not from values read off older plots.
 Display selection may need tightening after typesetting to meet ten pages.
 
@@ -125,7 +141,7 @@ Display selection may need tightening after typesetting to meet ten pages.
 | Optimization versus greedy and runtimes | `planning.csv`; nine equal feasible optima, not optimization superiority. |
 | Established error-aware comparator | Final task policy tables; established-rule adaptation, not full PBS reproduction. |
 | Source-error cancellation and service dependence | Service-diagnostics decomposition and balanced movement-classification results. |
-| AoII relationship | Retrospective position/zone AoII rankings; no online or general superiority claim. |
+| AoII relationship | Retrospective position/zone AoII rankings and a separate source-semantic matched-attempt no-go pilot; no optimality or general superiority claim. |
 | Practical versus ideal reversal | Fixed warning-margin sensitivity; late-versus-unnecessary warning tradeoff. |
 | Measured wireless context | Existing 20-trial HTTP audit, not one-way wireless loss characterization. |
 | Distributed edge/cloud and novelty positioning | Writing/literature task; explain relationship rather than promising an untested deployment. |
@@ -138,6 +154,12 @@ Display selection may need tightening after typesetting to meet ten pages.
   do not claim it demonstrates an online policy advantage. Protocol and
   tables: `evidence/service_aware_pilot_snapshot/`, interpretation:
   `docs/service_aware_pilot.md`.
+
+- The source-semantic AoII threshold pilot is also a no-go under the frozen
+  warning task: its modest entry-failure reductions come with unnecessary
+  warnings, no strict passes, and no guardrail-safe development selection.
+  Treat it as a labeled exploratory supplement result, not a successful
+  online method or a faithful published-policy comparison.
 
 - Primary buffered task passes: ideal 4/10, practical 5/10, degraded 1/10.
 - Buffered planning: six feasible recordings, median 44.0% savings versus best
@@ -159,6 +181,7 @@ python -m scripts.freeze_task_comparison --verify-only
 python -m scripts.freeze_service_diagnostics --verify-only
 python -m scripts.freeze_final_revision_checks --verify-only
 python -m scripts.freeze_environment_support --verify-only
+python -m scripts.freeze_aoii_baseline_pilot --verify-only
 python -m unittest tests.test_environment_support -v
 python -m unittest tests.test_frozen_task_methods tests.test_task_screening_planning -v
 python -m unittest tests.test_service_diagnostics -v

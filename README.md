@@ -21,6 +21,8 @@ written. Its figure assets remain in `figures/manuscript_archive/`.
 The [supplement netem task snapshot](evidence/supplement_netem_task_snapshot/)
 adds audited supported-window measured-arrival replays and a diagnosis of
 nonmonotonic warnings; it does not change the main-paper full-recording results.
+The separate [AoII pilot snapshot](evidence/aoii_baseline_pilot_snapshot/)
+preserves an exploratory, audited no-go comparison under matched attempts.
 The [final matched task comparisons](docs/frozen_task_method_comparison.md)
 and their [versioned tables and schedules](evidence/revision_task_comparison_snapshot/)
 complete the current experimental package. Check these without raw datasets:
@@ -30,6 +32,7 @@ python -m scripts.freeze_task_evidence --verify-only
 python -m scripts.freeze_task_comparison --verify-only
 python -m scripts.freeze_service_diagnostics --verify-only
 python -m scripts.freeze_final_revision_checks --verify-only
+python -m scripts.freeze_aoii_baseline_pilot --verify-only
 ```
 
 The [exploratory service diagnostics](docs/exploratory_service_diagnostics.md)

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "verdict": "NO-GO",
+  "source_pipelines_verified": 300,
+  "matched_per_seed_rows": 4140,
+  "recording_aggregate_rows": 1380,
+  "selected_policies_verified": 40,
+  "outer_replays_reproduced": 360,
+  "aoii_development_guardrail_passes": 0,
+  "analysis_manifest_sha256": "1753f95d2d4dbeb7d65c95a1d02b6edfdbaa40f81e90348bd7f81311c83adac0",
+  "audit_code_sha256": "715dd758937f43dc98fc81f456cfa2f02dd6f7166f7ab48fee1cdba4e46c0ad6",
+  "boundary": "Same-workspace deterministic replay audit; binary native rule checked by unit tests, not full reproduction of paper experiments"
+}
