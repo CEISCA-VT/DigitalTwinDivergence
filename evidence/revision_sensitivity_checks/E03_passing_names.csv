@@ -1,0 +1,22 @@
+receiver,rate,delay_ms,sequence
+extrapolation,1,0,playground00 street00 street01 street02
+extrapolation,1,50,playground00 street00 street01 street02
+extrapolation,1,200,playground00 street00 street01 street02
+extrapolation,2,0,playground00 street00 street01 street02
+extrapolation,2,50,playground00 street00 street01 street02
+extrapolation,2,200,playground00 street00 street01 street02
+extrapolation,5,0,playground00 street00 street01 street02
+extrapolation,5,50,playground00 street00 street01 street02
+extrapolation,5,200,playground00 street00 street01 street02
+extrapolation,10,0,playground00 street00 street01 street02
+extrapolation,10,50,playground00 street00 street01 street02
+extrapolation,10,200,playground00 street00 street01 street02
+hold,2,0,parking00 playground00 street00 street01 street02
+hold,2,50,parking00 playground00 street00 street01
+hold,2,200,parking00
+hold,5,0,playground00 street00 street01 street02
+hold,5,50,building00 playground00 street00 street01 street02
+hold,5,200,playground00 street00 street01 street02
+hold,10,0,playground00 street00 street01 street02
+hold,10,50,playground00 street00 street01 street02
+hold,10,200,playground00 street00 street01 street02

@@ -1,0 +1,9 @@
+receiver,rate,0,50,200
+extrapolation,1,4,4,4
+extrapolation,2,4,4,4
+extrapolation,5,4,4,4
+extrapolation,10,4,4,4
+hold,1,0,0,0
+hold,2,5,4,1
+hold,5,4,5,4
+hold,10,4,4,4
