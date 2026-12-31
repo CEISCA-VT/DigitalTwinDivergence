@@ -1,0 +1,7 @@
+setup,degraded,practical,ideal,recovered,recovered_names
+"hold, age_expanded",1,5,4,4,playground00 street00 street01 street02
+"hold, fixed_0p5",3,4,4,1,street02
+"hold, fixed_2p6",1,5,5,4,playground00 street00 street01 street02
+"hold, fixed_3p5",0,0,1,1,parking00
+"policy table, receiver=extrapolation",4,4,4,0,
+"policy table, receiver=hold",1,5,4,4,playground00 street00 street01 street02
